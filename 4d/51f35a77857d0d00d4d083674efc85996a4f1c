@@ -1,0 +1,19 @@
+package.json
+  s_bc0f0a609f9260::t_e3ac842b3668de 7
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "4d51f35a77857d0d00d4d083674efc85996a4f1c",
+  "prompts": {},
+  "sessions": {
+    "s_bc0f0a609f9260": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "81b34c4d-be63-4f49-85d0-c674ae663e8f",
+        "model": "unknown"
+      },
+      "human_author": "Trinity Chung <trinity.chung@genesis-ai.company>"
+    }
+  }
+}
