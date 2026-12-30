@@ -1,0 +1,29 @@
+src/app.sass
+  s_bc0f0a609f9260::t_13d47194774cf8 70,72-76
+src/lib/scripts.js
+  s_bc0f0a609f9260::t_83426d7d6804dd 182-190,194-195,202-204,207,209,211,214
+src/lib/songPreprocessor.js
+  s_bc0f0a609f9260::t_c743e87917aecf 18
+src/lib/songs/comes-and-goes.md
+  s_bc0f0a609f9260::t_349a5fc4836775 8-11,13,53,57,63
+src/lib/stores.js
+  s_bc0f0a609f9260::t_7815aed7ecb439 11-12
+src/routes/song/[slug]/+page.svelte
+  s_bc0f0a609f9260::t_1fafbbdb04f513 11,48-49,151-159,190,220,222-231
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "e3b82e549f5a2c53f3cff3e572353d3cc04134fa",
+  "prompts": {},
+  "sessions": {
+    "s_bc0f0a609f9260": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "81b34c4d-be63-4f49-85d0-c674ae663e8f",
+        "model": "unknown"
+      },
+      "human_author": "Trinity Chung <trinity.chung@genesis-ai.company>"
+    }
+  }
+}
