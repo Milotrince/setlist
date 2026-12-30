@@ -15,7 +15,7 @@ export function songPreprocessor(fileRegex = /\/songs\/.*\.md$/) {
       var song = text.slice(2).join(delimiter);
 
       // Lyrics-only mode hides whatever is inside .music.
-      // The script setting hides .romanized, .original or .solo.
+      // The languages setting hides either .romanized or .original for each language.
       const lines = pairScripts(song, isChordLine);
       const paired = lines.some(({ show }) => show);
       song = markMusic(lines.map(({ text }) => text).join("\n"))

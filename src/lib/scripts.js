@@ -179,27 +179,39 @@ function moveChords(chordLine, from, to, starts) {
   return layOut(chords, to);
 }
 
+/** The language of a lyric: "kr", "jp" or "ch". */
+function languageOf(original, romanized) {
+  if (/[가-힣]/.test(original)) return "kr";
+  if (/[ぁ-ヿ]/.test(original)) return "jp";
+  // Without kana, tell Chinese from kanji by its pinyin, where every word is a single syllable.
+  const words = romanized.toLowerCase().match(/[a-zü]+/g) ?? [];
+  return words.every((word) => word.match(/[aeiouü]+/g)?.length === 1) ? "ch" : "jp";
+}
+
 /**
  * Pair every lyric with its other script. A line that starts with ">" is the line before it in the other script.
  * Korean lines without one are romanized.
- * Returns lines of { text, show }, where show lists the classes of a line that only some modes include.
+ * Returns lines of { text, show }, where show is the script and language of a line that has two versions,
+ * such as "romanized jp".
  */
 export function pairScripts(song, isChordLine) {
   const source = song.split("\n");
   const lines = [];
   const pair = (text, startsOf) => {
     const lyric = lines.pop();
-    const [primary, secondary] = FOREIGN.test(lyric.text) ? ["original", "romanized"] : ["romanized", "original"];
+    const foreignFirst = FOREIGN.test(lyric.text);
+    const language = foreignFirst ? languageOf(lyric.text, text) : languageOf(text, lyric.text);
+    const [primary, secondary] = foreignFirst ? ["original", "romanized"] : ["romanized", "original"];
     const above = lines.at(-1);
     const chords = above && !above.show && isChordLine(above.text) ? above : null;
-    lines.push({ text: lyric.text, show: primary });
+    lines.push({ text: lyric.text, show: `${primary} ${language}` });
     if (chords) {
-      chords.show = primary;
+      chords.show = `${primary} ${language}`;
       const moved = moveChords(chords.text, lyric.text, [...text], startsOf(lyric.text, primary));
-      lines.push({ text: moved.chords, show: `${secondary} solo` });
+      lines.push({ text: moved.chords, show: `${secondary} ${language}` });
       text = moved.text;
     }
-    lines.push({ text, show: secondary });
+    lines.push({ text, show: `${secondary} ${language}` });
   };
   source.forEach((text, i) => {
     if (text.startsWith("> ")) {

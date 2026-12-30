@@ -63,14 +63,14 @@ pre
   white-space: nowrap
   > span
     display: inline-block
-    color: $primary
     transform: translateX(0.08ch) scaleX(0.42)
     transform-origin: left
 
 .lyrics-only .music,
-.lyrics-only .pad,
-.script-romanized .original,
-.script-original .romanized,
-.script-both .solo,
-.script-both .pad
+.lyrics-only .pad
   display: none
+
+@each $language in jp, kr, ch
+  .reads-#{$language} .romanized.#{$language},
+  .song:not(.reads-#{$language}) .original.#{$language}
+    display: none

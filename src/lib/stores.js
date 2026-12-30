@@ -8,4 +8,5 @@ export const transposeStore = writable(0);
 export const sharpStore = writable(true);
 export const instrumentTuningStore = writable('EADGBE');
 export const lyricsOnlyStore = writable(false);
-export const scriptStore = writable('both');
+// Languages to show in their own script. The rest are romanized.
+export const languagesStore = writable(['en', 'kr']);

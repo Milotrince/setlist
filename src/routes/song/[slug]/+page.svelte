@@ -8,7 +8,7 @@
     sharpStore,
     instrumentTuningStore,
     lyricsOnlyStore,
-    scriptStore,
+    languagesStore,
   } from "$lib/stores.js";
   import { onMount } from "svelte";
   export let data;
@@ -44,6 +44,8 @@
     "CGCGCE",
     "GCEA",
   ];
+
+  const languages = ["en", "jp", "kr", "ch", "fr"];
 
   function setTuning(value: string) {
     instrumentTuningStore.set(value.trim() || "EADGBE");
@@ -146,12 +148,15 @@
   </div>
   {#if data.meta.romanized}
     <div class="control">
-      <div class="label">script</div>
-      <select bind:value={$scriptStore}>
-        <option value="romanized">romanized</option>
-        <option value="original">original</option>
-        <option value="both">both</option>
-      </select>
+      <div class="label">languages</div>
+      <div class="languages">
+        {#each languages as language}
+          <label>
+            <input type="checkbox" value={language} bind:group={$languagesStore} />
+            {language}
+          </label>
+        {/each}
+      </div>
     </div>
   {/if}
   <div class="control">
@@ -182,7 +187,7 @@
     {/each}
   </div>
 
-  <div class={`script-${$scriptStore}`} class:lyrics-only={$lyricsOnlyStore} style={`font-size: ${fontSize}rem; column-count: ${columns}`}>
+  <div class={`song ${$languagesStore.map((language) => `reads-${language}`).join(" ")}`} class:lyrics-only={$lyricsOnlyStore} style={`font-size: ${fontSize}rem; column-count: ${columns}`}>
     <!-- svelte-ignore a11y-no-static-element-interactions -->
     <div class:editing={editable} on:dblclick={() => (editable = !editable)} contenteditable={editable}>
       <svelte:component this={data.content} />
@@ -212,8 +217,18 @@
       padding: 0 6px
       font-size: inherit
     // Line up with the buttons, which come after the value.
-    select, .lyrics-toggle
+    select, .lyrics-toggle, .languages
       margin-left: 34px
+    .languages
+      display: flex
+      flex-wrap: wrap
+      gap: 4px 12px
+      label
+        display: flex
+        align-items: center
+        gap: 4px
+      input
+        margin: 0
     .lyrics-toggle
       min-width: 44px
   .artist
