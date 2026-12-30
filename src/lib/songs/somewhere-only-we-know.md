@@ -1,15 +1,15 @@
 ---
 title: Somewhere Only We Know
 artist: Keane
+genre: pop
 tags: [2000s, pop]
 ---
 
 For the original key transpose -3, or -5 with capo on the 2nd fret.
- 
- 
+
 [Intro]
 C   C/B   Dm   Gsus4   G   x2
- 
+
 [Verse 1]
 C              C/B
 I walked across an empty land
@@ -19,8 +19,7 @@ C               C/B
 I felt the earth beneath my feet
 Dm                       Gsus4        G
 Sat by the river, and it made me complete
- 
- 
+
 [Pre-Chorus]
 Am               Em
 Oh, simple thing, where have you gone?
@@ -30,8 +29,7 @@ Am             Em
 So tell me when you're gonna let me in
 Dm                             F             G
 I'm getting tired and I need somewhere to begin
- 
- 
+
 [Verse 2]
 C              C/B
 I came across a fallen tree
@@ -41,8 +39,7 @@ C                C/B
 Is this the place we used to love?
 Dm                               Gsus4    G
 Is this the place that I've been dreaming of?
- 
- 
+
 [Pre-Chorus]
 Am               Em
 Oh, simple thing, where have you gone?
@@ -52,8 +49,7 @@ Am             Em
 So tell me when you're gonna let me in
 Dm                             F             G
 I'm getting tired and I need somewhere to begin
- 
- 
+
 [Chorus]
 F                 C                 G
 And if you have a minute, why don't we go
@@ -67,8 +63,7 @@ Em                     Dm
 Somewhere only we know?
   Em                   Dm    G
 Somewhere only we know?
- 
- 
+
 [Pre-Chorus]
 Am                Em
 Oh, simple thing, where have you gone?
@@ -78,8 +73,7 @@ Am              Em
 So tell me when you're gonna let me in
 Dm                           F              G
 I'm getting tired and I need somewhere to begin
- 
- 
+
 [Chorus]
 Dm                C/E               G
 And if you have a minute, why don't we go
@@ -91,11 +85,10 @@ Dm
 So why don't we go?
               Em
 So why don't we go?
- 
+
 Ooh, aah over Instrumental
 Dm    C  G  x2
- 
- 
+
 [Outro]
 Dm                C           G
 This could be the end of everything

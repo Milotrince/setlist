@@ -1,19 +1,19 @@
 ---
 title: Metamodernity
 artist: Vansire
+genre: indie
 tags: [2020s, dream pop]
 ---
 
 [Intro]
 Dm7  Bbmaj7  Gm7     Fmaj7
 Dm7  G       Bbmaj7  Fmaj7
- 
+
 Dm7  Bbmaj7  Gm7     Fmaj7
 Dm7  G       Bbmaj7  Fmaj7
- 
+
 Dm7  Bbmaj7
- 
- 
+
 [Verse 1]
                Gm7
 Next to Hudson Yards
@@ -27,8 +27,7 @@ G               Bbmaj7
 From an E Train
     Dm7           C   Bbmaj7
 And sing about it in LA
- 
- 
+
 [Verse 2]
 Gm7                  Fmaj7
   With clouds in the rearview
@@ -42,8 +41,7 @@ Of your favorite song
 That you quote each day
          Dm7
 With the words all wrong
- 
- 
+
 [Chorus]
    Bbmaj7           Gm7
 So call me when the world looks bleak
@@ -53,15 +51,13 @@ I love you but it's hard to believe
 With every day we'll start to see
     Fmaj7       Dm7
 The rest is metamodernity
- 
- 
+
 [Interlude]
      Bbmaj7  Gm7     Fmaj7
 Dm7  G       Bbmaj7  Fmaj7
- 
+
 Dm7  Bbmaj7
- 
- 
+
 [Verse 3]
               Gm7
 With agrestic charm
@@ -75,10 +71,9 @@ G               Bbmaj7
 From the wildfires
       Dm7           C    Bbmaj7
 Which mantle the horizon line
- 
+
 Gm7  Fmaj7  Dm7
- 
- 
+
 [Verse 4]
 C          G
   From the outset
@@ -88,8 +83,7 @@ It's been hard to tell
 Why I'd feel this down
         Dm7       C
 When it all bodes well
- 
- 
+
 [Chorus]
    Bbmaj7           Gm7
 So call me when the world looks bleak
@@ -99,10 +93,9 @@ I love you but it's hard to believe
 With every day we'll start to see
     Fmaj7       Dm7
 The rest is metamodernity
- 
- 
+
 [Outro]
      Bbmaj7  Gm7     Fmaj7
 Dm7  G       Bbmaj7  Fmaj7
- 
+
 Dm7  F

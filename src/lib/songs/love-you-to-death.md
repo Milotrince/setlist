@@ -1,6 +1,7 @@
 ---
 title: Love You To Death
 artist: Type O Negative
+genre: rock
 tags: [alt rock, 1990s, imo2025]
 ---
 
@@ -38,7 +39,6 @@ Shall I prove I mean what I'm sayin', beggin'
           G#m                                  C#
 I say the beast inside of me is gonna get ya, get ya, yeah...
 
-
 [Chorus]
 A#  A  G#  G
 
@@ -49,13 +49,12 @@ G#m       C#7           G#m      C#7
 deeath               to deeeath
 
 A#  A  G#  G
-  
+
 A#        F             G#       D#
   Aaaaaa'aaaaah, Let me love you to...
   Aaaaaa'aaaaah, Let me love you to...
 G#m       C#7           G#m      C#7
 deeath                to deeeath
-
 
 [Outro]
 Esus2  D#m  Bsus2  F#

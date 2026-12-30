@@ -1,11 +1,13 @@
 ---
 title: Leather Jacket / 가죽자켓
 artist: HYUKOH / 혁오
+genre: kpop
 tags: [2010s, indie, rock, kpop]
 ---
 
-Bm7 x7x777x
-E9  076777x
+Chords:
+Bm7      7x777x
+E9       076777
 
 [Verse 1]
 풀린 신발끈은 꽉 매야 해

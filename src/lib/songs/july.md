@@ -1,6 +1,7 @@
 ---
 title: July
 artist: Noah Cyrus
+genre: pop
 tags: [pop, 2020s]
 ---
 
@@ -13,7 +14,6 @@ G|---2---------------0---|
 D|---2---------------2---|
 A|---0---0---2---3---3---|
 E|---x---------------x---|
-
 
 [Intro]
 | Am  | C   | F   | F   | x2
@@ -32,13 +32,11 @@ While you're throwing back beers
 
 I'm alone in bed
 
-
 [Pre-Chorus]
       Am    C             F
 You know I, I'm afraid of change
           Am    C            F
 Guess that's why we stay the same
-
 
 [Chorus]
 N.C.          C
@@ -54,7 +52,6 @@ Better than I do, darling, I know
           Am                 Dm  N.C.
 I'm not enough, but I still stay
 
-
 [Verse 2]
 Am                C
 Feels like a lifetime
@@ -69,13 +66,11 @@ Loving you being one
 
 But I can't move on
 
-
 [Pre-Chorus]
       Am    C             F
 You know I, I'm afraid of change
           Am    C            F
 Guess that's why we stay the same
-
 
 [Chorus]
 N.C.          C
@@ -91,7 +86,6 @@ All of the things I could not know
            Am           Dm   N.C.
 I let you down so I could stay
 
-
 [Bridge]
 N.C.               Am
 If you want me to leave
@@ -100,11 +94,9 @@ Then tell me to leave and, baby, I'll go
 
 And baby, I'll go
 
-
 [Whistle]
 | Am  | C   | F   | F   | x2
 | Dm  | Am  | F   | F   | x2
-
 
 [Outro]
       N.C.

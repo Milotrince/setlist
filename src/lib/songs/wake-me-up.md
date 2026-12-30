@@ -1,13 +1,14 @@
 ---
 title: Wake Me Up
 artist: Avicii
+genre: electronic
 tags: [2010s, edm]
 ---
 
 [Intro]
 Bm   G   D   A
 Bm   G   D   A F#
- 
+
 [Verse 1]
 Bm       G              D         A
 Feeling my way through the darkness
@@ -25,7 +26,7 @@ Bm       G              D         A
 Well life will pass me by if I don't open up my eyes
 Bm       G          D         A
 Well that's fine by me
- 
+
 [Chorus]
             Bm      G       D     A
 So wake me up when it's all over
@@ -35,7 +36,7 @@ When I'm wiser and I'm older
 All this time I was finding myself, And I
 Bm      G     D      A
 didn't know I was lost
- 
+
             Bm      G       D     A
 So wake me up when it's all over
           Bm    G     D        A
@@ -44,7 +45,7 @@ When I'm wiser and I'm older
 All this time I was finding myself, And I
 Bm      G     D      A
 didn't know I was lost
- 
+
 [Verse 2]
 Bm       G              D         A
 I tried carrying the weight of the world
@@ -62,7 +63,7 @@ Bm       G              D         A
 Life's a game made for everyone
 Bm       G          D         A
 And love is the prize
- 
+
 [Chorus]
             Bm      G       D     A
 So wake me up when it's all over
@@ -72,7 +73,7 @@ When I'm wiser and I'm older
 All this time I was finding myself, And I
 Bm      G     D      A
 didn't know I was lost
- 
+
             Bm      G       D     A
 So wake me up when it's all over
           Bm    G     D        A
@@ -81,7 +82,7 @@ When I'm wiser and I'm older
 All this time I was finding myself, And I
 Bm      G     D      A
 didn't know I was lost
- 
+
 Bm      G     D      A
 didn't know I was lost
 Bm      G     D      A

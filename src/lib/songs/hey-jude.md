@@ -1,8 +1,10 @@
 ---
 title: Hey Jude
 artist: Beatles
+genre: rock
 tags: [1960s, rock]
 ---
+
 Capo 3
 
 [Verse 1]
@@ -11,7 +13,7 @@ Hey Jude, don't make it bad, take a sad song and make it better
   G                           D                    A       A7      D
 Remember to let her into your heart, then you can start to make it better
     D               A               A7                 D
-Hey Jude, don't be afraid, you were made to go out and get her 
+Hey Jude, don't be afraid, you were made to go out and get her
     G                             D                A      A7      D
 The minute you let her under your skin, then you begin to make it better
 
@@ -44,6 +46,7 @@ And don't you know that it's just you, hey Jude, you'll do,
 the movement you need is on your shoulders
 
 [Interlude] D  D7  A7
+
 [Verse 3]
     D                   A           A7                   D
 Hey Jude, don't make it bad, take a sad song and make it better

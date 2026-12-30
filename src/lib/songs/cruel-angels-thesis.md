@@ -1,134 +1,166 @@
 ---
 title: A Cruel Angel's Thesis
-artist: Yoko Takahashi (Neon Genesis Evangelion)
+artist: Yoko Takahashi
+genre: jpop
 tags: [1990s, anime]
 ---
 
-Cm Fm      Bb        Eb
-Like an angel who has forsaken sympathy,
-Cm  Fm       Gm        Abmaj7
-Rise up, young boy, and make yourself a legend!
+https://www.ufret.jp/song.php?data=1090
 
 [Intro]
-Cm Fm Bb Eb
-Cm Fm Bb Cm
+Cm Fm      Bb        Eb
+zankoku na tenshi no you ni
+> 残酷な天使のように
+Cm  Fm     Gm7       Abmaj7
+shounen yo shinwa ni nare
+> 少年よ 神話になれ
 
-[Verse]
-Eb              Bb
-Blue skies and beckoning winds...
-    Cm        Bb        Abmaj7
-Are trying to open the door of your heart.
-           Bb         Eb        Cm
-But you're gazing at me as if you cannot see;
-    Dm7                       F/G    G
-You just stand there, smiling vacantly.
+Cm  Fm  Bb  Eb
+Cm  Fm  Bb  Cm
 
-Eb              Bb   
-Your eyes hold such innocence;
-       Cm           Bb              Abmaj7
-You're blind to the fate that will soon come to pass.
-         Bb         Eb          Cm
-But it's summoning you with a touch like a sigh;
-    Dm7                     F/G G F/G G
-You seek it without knowing why.
+[Verse 1]
+Eb  Bb
+aoi kaze ga ima
+> 蒼い風がいま
+Cm        Bb  Abmaj7
+mune no doa o tataite mo
+> 胸のドアを叩いても
+Bbsus4       Bb     Ebsus4 Cm7
+watashi dake o tada mitsumete
+> 私だけをただ見つめて
+Dm7        Gsus4 G
+hohoenderu ana   ta
+> 微笑んでるあなた
 
-[Pre-Chorus]
-Abmaj7                         Gm7     Cm7
-But, someday, I know that you will be awakened...
-Fm7                Ab/Bb     Eb
-And your eyes will finally see.
-Abmaj7                             Gm7        Cm7
-These wings on your back are just waiting to guide you;
-Fdim7                        F/G G
-The future will soon set you free!
+Eb      Bb
+sotto fureru mono
+> そっとふれるもの
+Cm    Bb         Abmaj7
+motomeru koto ni muchuu de
+> もとめることに夢中で
+  Bbsus4 Bb     Ebsus4 Cm7
+unmei sa e mada shiranai
+> 運命さえまだ知らない
+ Dm7      Gsus4 G  Gsus4 G
+itaike na hito  mi
+> いたいけな瞳
 
-[Chorus]
-Cm         Fm        Bb                Eb
-This cruel thesis, a spiteful angel's litany,
-Cm        Fm            Bb              Eb
-Will soon soar from the window of your destiny.
-Cm        Fm        Bb          Eb
-White-hot pathos, a desecrated symphony;
-Cm        Fm          Bb                 Cm    
-Stay true to this and don't betray your memory!
-Cm        Fm              Bb            Eb
-Come now, reach out - you must embrace reality!
-Cm       Fm             Bb               Cm   
-Rise up, young boy, and make yourself a legend!
+[Pre-Chorus 1]
+Abmaj7        Gm7    Cm
+dakedo itsuka kizuku deshou
+> だけどいつか気付くでしょう
+Fm7    Bb7     Bbm7 Eb7
+sono senaka ni wa
+> その背中には
+Abmaj7       Gm7    Cm
+haruka mirai mezasu tame no
+> 遥か未来めざすための
+Dm7              G Gsus4 G
+hane ga aru koto
+> 羽根があること
+
+[Chorus 1]
+Cm Fm      Bb        Eb
+zankoku na tenshi no teeze
+> 残酷な天使のテーゼ
+Cm  Fm      Bb       Eb
+madobe kara yagate tobitatsu
+> 窓辺からやがて飛び立つ
+Cm  Fm      Bb      Eb
+hotobashiru atsui patosu de
+> ほとばしる熱いパトスで
+Cm Fm    Bb      Cm
+omoide o uragiru nara
+> 思い出を裏切るなら
+     Fm     Bb    Eb
+kono sora o daite kagayaku
+> この宇宙を抱いて輝く
+Cm  Fm     Bb  Gm Bb   Cm
+shounen yo shinwa ni nare
+> 少年よ 神話になれ
 
 [Instrumental]
-Cm                     1
+Cm   Ab   Cm      Ab
+Fm7  Gm7  Abmaj7  Gm7
+Fm7  Gm7  Abmaj7  Bb  G
+Cm   Fm   Bb      Eb
+Cm   Fm   Bb      Cm
+Cm   Fm   Bb      Eb
+Cm   Fm   Bb      Cm
 
-Fm7 Gm7 Abmaj7 Gm7
-Fm7 Gm7 Abmaj7 Bb (Abdim)   2
-Cm Fm Bb Eb
-Cm Fm Bb Cm
-Cm Fm Bb Eb
-Cm Fm Bb Cm
+[Verse 2]
+Eb    Bb
+zutto nemutteru
+> ずっと眠ってる
+Cm         Bb    Abmaj7
+watashi no ai no yurikago
+> 私の愛の揺りかご
+   Bbsus4  Bb      Ebsus4    Cm7
+anata dake ga yume no shisha ni
+> あなただけが夢の使者に
+  Dm7        Gsus4 G
+yobareru asa ga ku ru
+> 呼ばれる朝がくる
 
-[Verse]
-Eb                Bb
-You've slept for ever-so-long...
-Cm          Bb             Abmaj7
-Embraced in affection and cradled with care.
-         Bb                           Eb       Cm
-But with morning's approach comes an echoing cry;
-   Dm7                    F/G        G
-It tells you to wave your dreams goodbye.
+Eb    Bb
+hosoi kubisuji o
+> 細い首筋を
+Cm    Bb      Abmaj7
+tsukiakari ga utsushiteru
+> 月あかりが映してる
+  Bbsus4 Bb      Ebsus4 Cm7
+sekaijuu no toki o tome te
+> 世界中の時を止めて
+  Dm7         Gsus4 G Gsus4 G
+tojikometai kedo
+> 閉じこめたいけど
 
-Eb               Bb
-And the moon is shining above;
-   Cm        Bb             Abmaj7
-It wishes to show just how fragile you are.
-          Bb                       Eb       Cm
-You're so frail and slight in its silvery light;
-    Dm7                    F/G G F/G G
-Our fate is not one we can fight.
+[Pre-Chorus 2]
+Abmaj7          Gm7  Cm
+moshi mo futari aeta koto ni
+> もしもふたり逢えたことに
+Fm7    Bb7   Bbm7 Eb7
+imi ga aru nara
+> 意味があるなら
+Abmaj7         Gm7   Cm
+watashi wa sou jiyuu o shiru
+> 私はそう自由を知る
+Dm7             G Gsus4 G
+tame no baiburu
+> ためのバイブル
 
-[Pre-Chorus]
-Abmaj7                           Gm7  Cm7
-But, someday, I hope that we'll be reunited...
-Fm7               Ab/Bb         Eb
-If that is what's destined to be.
-Abmaj7                       Gm7     Cm7
-Perhaps we'll discover that elusive Bible,
-Fdim7                       F/G G
-And then we will finally be free!
+[Chorus 2]
+Cm Fm      Bb        Eb
+zankoku na tenshi no teeze
+> 残酷な天使のテーゼ
+Cm  Fm       Bb        Eb
+kanashimi ga soshite hajimaru
+> 悲しみがそしてはじまる
+Cm  Fm      Bb        Eb
+dakishimeta inochi no katachi
+> 抱きしめた命のかたち
+Cm   Fm      Bb       Cm
+sono yume ni mezameta toki
+> その夢に目覚めたとき
+     Fm      Bb       Eb
+dare yori mo hikari o hanatsu
+> 誰よりも光を放つ
+Cm  Fm7    Fm  Gm    Ab Bb
+shounen yo shinwa ni na re
+> 少年よ 神話になれ
 
-[Chorus]
-Cm         Fm        Bb                Eb
-This cruel thesis, a spiteful angel's mockery,
-Cm         Fm          Bb           Eb
-Will bring with it the sorrow of futility.
-Cm      Fm          Bb           Eb
-Hold on tightly and do not lose vitality;
-Cm       Fm           Bb                Cm    
-You must wake up, for now the dream is history!
-Cm        Fm              Bb            Eb
-Come now, reach out - you must embrace humanity!
-Cm       Fm             Bb               Cm   
-Rise up, young boy, and make yourself a legend!
+[Pre-Chorus 3]
+Abmaj7       Gm7     Cm
+hito wa ai o tsumugi nagara
+> 人は愛をつむぎながら
+Fm7     Bb7    Bbm7 Eb7
+rekishi o tsukuru
+> 歴史をつくる
+Abmaj7       Gm7   Cm
+megami nante narenai mama
+> 女神なんてなれないまま
+Dm7              G Gsus4 G
+watashi wa ikiru
+> 私は生きる
 
-[Pre-Chorus]
-Abmaj7                     Gm7          Cm7
-Love is the thread of the story that's woven...
-Fm7           Ab/Bb         Eb
-Of future and present and past.
-Abmaj7          Gm7           Cm7
-I may not ever ascend to the heavens,
-Fdim7                         F/G G
-But I know my love will still last!
-
-[Chorus]
-Cm         Fm        Bb                Eb
-This cruel thesis, a spiteful angel's litany,
-Cm        Fm            Bb              Eb
-Will soon soar from the window of your destiny.
-Cm        Fm        Bb          Eb
-White-hot pathos, a desecrated symphony;
-Cm        Fm          Bb                 Cm    
-Stay true to this and don't betray your memory!
-Cm        Fm              Bb            Eb
-Come now, reach out - you must embrace reality!
-Cm       Fm             Bb               Cm   
-Rise up, young boy, and make yourself a legend!
+[Chorus 1]

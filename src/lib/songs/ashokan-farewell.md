@@ -1,8 +1,10 @@
 ---
 title: Ashokan Farewell
 artist: Jay Ungar
+genre: folk
 tags: [1980s, folk]
 ---
+
 [Verse 1]
 D                  D7         G           Em
 The sun is sinking low in the sky above Ashokan.

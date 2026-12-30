@@ -1,8 +1,10 @@
 ---
 title: Yesterday
 artist: Beatles
+genre: rock
 tags: [1960s, pop, rock]
 ---
+
 Capo 5
 
 [Intro] C

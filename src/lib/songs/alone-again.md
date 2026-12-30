@@ -1,15 +1,14 @@
 ---
 title: Alone Again
 artist: Gilbert O'Sullivan
+genre: folk
 tags: [1970s, folk]
 ---
 
 [Intro]
-
 F#maj7  F#6
 A#m7   A#7sus4   A#m7
 G#m7  C#7b9  F#
-
 
 [Verse 1]
 F#maj7                  F#6
@@ -75,14 +74,13 @@ I truly am in__deed,
   G#m7      C#7b9    F#
 Alone again, naturally
 
-
 [Bridge]
     A
 It seems to me that
 
 There are more hearts
 E7              E7/D
-broken in the world 
+broken in the world
                G#m7b5
 that can't be mended
 C#7b9      A

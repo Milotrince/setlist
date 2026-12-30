@@ -1,10 +1,14 @@
 ---
 title: Someone to Lava
 artist: Jim Murphy
+genre: soundtrack
 tags: [2010s, movie]
 ---
+
 Capo 5
+
 [Intro] G
+
 [Verse 1] G D7 C G D7
 a long long time ago, there was a volcano
 Living all alone, in the middle of the sea.
@@ -30,6 +34,7 @@ Now she was so ready to meet him above the sea
 as he sang his song of hope for the last time.
 
 [Chorus]
+
 [Verse]
 Rising from the sea below stood a lovely volcano
 looking all around but she could not see him.
@@ -39,6 +44,7 @@ He filled the sea with his tears and watched his dreams disappear
 as she remembered what his song meant to her.
 
 [Chorus] (Female)
+
 [Verse]
 Oh they were so happy to finally meet above the sea,
 all together now their lava grew and grew.

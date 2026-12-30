@@ -1,16 +1,17 @@
 ---
 title: Time to Pretend
 artist: MGMT
+genre: indie
 tags: [alt rock, 2000s, imo2025]
 ---
 
 Capo 2
 
-C x23010
-F x33210
+Chords:
+C        x23010
+F        x33210
 
 [Intro]
-
 e|-----------------|------------------|
 B|--10--10--10--10-|---8---7---8---10-|
 G|-7---7---7---7---|-7---7---7---7----|  (x4)
@@ -25,7 +26,6 @@ I'll move to Paris, shoot some heroin and fuck with the stars
                            F                       C
 You man the island and the cocaine and the elegant cars
 
-
 [Pre-Chorus]
 F
 This is our decision to live fast and die young.
@@ -36,9 +36,7 @@ Yeah it's overwhelming, but what else can we do?
                                                 C
 Get jobs in offices and wake up for the morning commute?
 
-
 [Chorus 1]
-
 G                                Em
 Forget about our mothers and our friends.
         F     G     C
@@ -47,7 +45,6 @@ We were fated to pretend
               to pretend
 We were fated to pretend
               to pretend
-
 
 [Verse 2]
 C                                 F                      C
@@ -59,7 +56,6 @@ I'll miss my sister, miss my father, miss my dog and my home
 C                                  F                          C
 Yeah I'll miss the boredom and the freedom and the time spent alone
 
-
 [Pre-Chorus]
 F
 But there is really nothing, nothing we can do
@@ -70,9 +66,7 @@ The models will have children, we'll get a divorce
                                                      C
 we'll find some more models, everything must run its course
 
-
 [Chorus]
-
 G                                             Em
 We'll choke on our vomit and that will be the end
         F     G     C
@@ -86,7 +80,6 @@ I said, yea yea yeah
         yea yea yeah
         yea yea yeah
         yea yea yeah
-
 
 ---
 

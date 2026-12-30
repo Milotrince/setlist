@@ -1,11 +1,12 @@
 ---
 title: Rhiannon
 artist: Fleetwood Mac
+genre: rock
 tags: [1970s, rock]
 ---
- 
+
 [Intro]
-Am  F х2
+Am  F x2
 
 [Verse 1]
 Am
@@ -83,12 +84,10 @@ Taken by, taken by the sky
 Am                     F
 Taken by, taken by the sky
 
-Am  F х7
+Am  F x7
 
 [Outro]
 Am                                  F
 Dreams unwind and love's a state of mind
 Am                                  F
 Dreams unwind and love's a state of mind . . . .
-
-Set8m   C      G    D

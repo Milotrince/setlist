@@ -1,6 +1,7 @@
 ---
 title: Still Alive (Portal)
 artist: Jonathan Coulton
+genre: soundtrack
 tags: [2000s, game]
 ---
 
@@ -16,7 +17,7 @@ D      Bm         D       Bm       D     Bm
     We do what we must be-cause we can
 Em              A                      Bb
 For the good of all of us, ex-cept the ones who are dead
- 
+
             F        C           Bb        F
 But there's no sense crying over every mis-take
          F       C               Bb         F
@@ -25,9 +26,9 @@ You just keep on trying till you run out of cake
 And the science gets done and you make a neat gun
         Bb         A           D     Bm
 For the people who are still a-live
- 
+
 D     Bm     D     Bm
- 
+
 D       Bm       D       Bm
     I'm not even angry
 D       Bm        D      Bm         D     Bm
@@ -40,7 +41,7 @@ D       Bm          D        Bm   D     Bm
     And threw every piece in-to a fire
 Em                A                     Bb
 As they burned it hurt because I was so happy for you
- 
+
           F         C           Bb        F
 Now these points of data make a beautiful line
           F      C              Bb         F
@@ -49,9 +50,9 @@ And we're out of beta, we're re-leasing on time
 So I'm glad I got burned, think of all the things we learned
         Bb         A           D     Bm
 For the people who are still a-live
- 
+
 D     Bm     D     Bm
- 
+
 D   Bm           D        Bm
     Go ahead and leave me
 D     Bm            D      Bm      D      Bm
@@ -64,7 +65,7 @@ D   Bm         D        Bm      D       Bm
     That was a joke, ha ha, fat chance
 Em          A                          Bb
 Anyway this cake is great, It's so del-icious and moist
- 
+
         F        C                    Bb         F
 Look at me still talking when there's science to do
        F        C                 Bb           F
@@ -73,7 +74,7 @@ When I look out there it makes me glad I'm not you
 I've ex-periments to run, there is research to be done
        Bb         A           D      Bm
 On the people who are still a-live
- 
+
        D          Bm         D     Bm
 And be-lieve me I am still a-live
           D           Bm          D     Bm
@@ -84,9 +85,9 @@ I feel fan-tastic and I'm still a-live
 While you're dying I'll be still a-live
                 D           Bm         D     Bm
 And when you're dead I will be still a-live
- 
+
 D      Bm
- 
+
       A
 Still   live
       A

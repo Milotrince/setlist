@@ -1,6 +1,7 @@
 ---
 title: It's You
 artist: Joyce Cooling
+genre: jazz
 tags: [1980s, bossa nova]
 ---
 
@@ -20,7 +21,7 @@ D|-2---------0---------|-2---------4---------|-2---------5----2----|-2---------2
 A|-3-------------------|-3---------5---------|-3-------------------|-3---------3---------|
 E|-----------3---------|-----------0---------|-----------5----2----|------3---------3----|
 
-                                                             Bm7 A#m7  Am7       Amadd13   
+                                                             Bm7 A#m7  Am7       Amadd13
 E|---------------------|---------------------|-----------------------||------------------|
 B|-0---------0---------|-0---------0---------|-0---------0----7---6--||-5---------5------|
 G|-0---------0---------|-0---------0---------|-0---------0----7---6--||-5---------5------|
@@ -67,64 +68,64 @@ D|-2---------2---------|-2---------2----7---6---|
 A|-3---------3---------|-3---------3------------|
 E|------3---------3----|------3---------7---6---|
 
-
 [Intro]
 Cmaj7     Gsus2         Cmaj7     Em9       \
 na-naa na na-naa na na  na-naa na naa       |
-Cmaj7    Am7add11 F#m7add11  Cmaj7 Cmaj7/G  |  (2x)
+Cmaj7    Am7add11 F#m7add11  Cmaj7 Cmaj7/G  |  x2
 na-naa na na-naa na na       naa            /
 
 Cmaj7  Cmaj7/G  Cmaj7 Cmaj7/G
 naa.. naa-na-naa.. nana.. naa-na-naa..
 
 [Verse 1]
-Bm7 A#m7  Am7 Amadd13        Bm7     A#7add13 A#7                  
-Take a    ride,      let the stars decide 
+Bm7 A#m7  Am7 Amadd13        Bm7     A#7add13 A#7
+Take a    ride,      let the stars decide
 Am7        D9                F6   A#7add13 A#7
-  There is nothing you can lose 
-Am7              Bm7               C6                Bm7 
-Throw away your fears and let the feeling come on through 
+  There is nothing you can lose
+Am7              Bm7               C6                Bm7
+Throw away your fears and let the feeling come on through
 Cmaj7     Bm7      Am7add11       Cmaj7  Cmaj7/G     Bm7 A#m7
-Can't you see that all I want is you – me and you 
+Can't you see that all I want is you – me and you
 
 [Bridge]
 Am7         D9    Em9             A7add13 A7
-Close your eyes     and trust the feeling 
+Close your eyes     and trust the feeling
 A#m7add11   D#9               G#maj7   Fadd9/A Eadd9/G#
-     Deep inside you know the answer 
+     Deep inside you know the answer
 Gmaj7     C#9     Cmaj7            F6
   Hold me now –     I'll show you how
 Bm7 A#m7 Am7  A#m7   Bm7   Cmaj7 Cmaj7/G
-Loving you is what's on my mind – all the time 
+Loving you is what's on my mind – all the time
 
 [Verse 2]
-Bm7 A#m7  Am7 Amadd13           Bm7   A#7add13 A#7                  
-Take a    flight,     stay with me tonight 
+Bm7 A#m7  Am7 Amadd13           Bm7   A#7add13 A#7
+Take a    flight,     stay with me tonight
 Am7      D9             F6   A#7add13 A#7
-  Let me kiss away your blues 
-Am7              Bm7                  C6               Bm7 
-Alone together, side by side, we'll know just what to do 
+  Let me kiss away your blues
+Am7              Bm7                  C6               Bm7
+Alone together, side by side, we'll know just what to do
   Cmaj7               Bm7   Am7add11    Cmaj7  Cmaj7/G
-A magic dance that's only meant for two – me and you 
+A magic dance that's only meant for two – me and you
 
 [Bridge]
 Am7         D9    Em9             A7add13 A7
-Close your eyes     and trust the feeling 
+Close your eyes     and trust the feeling
 A#m7add11   D#9               G#maj7   Fadd9/A Eadd9/G#
-     Deep inside you know the answer 
+     Deep inside you know the answer
 Gmaj7     C#9     Cmaj7            F6
   Hold me now –     I'll show you how
 Bm7 A#m7 Am7  A#m7   Bm7   Cmaj7 Gsus2 Cmaj7 Em9
-Loving you is what's on my mind – all the time 
+Loving you is what's on my mind – all the time
 
 Cmaj7    Am7add11 F#m7add11  Cmaj7 Cmaj7/G
 na-naa na na-naa na na       naa
 
-[Instrumental: Verse, Bridge] 
+[Instrumental: Verse, Bridge]
+
 [Sung: Verse 2, Bridge]
 
-[Chorus] (2x)
-     C         Gsus2     F#m  B     Em         Am7  Bm7  C6  Bm7 
+[Chorus] x2
+     C         Gsus2     F#m  B     Em         Am7  Bm7  C6  Bm7
 It's you, it's you, it's you on my mind – it's you
 It's you, it's you, I see by my side – it's you
 

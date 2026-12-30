@@ -1,16 +1,18 @@
 ---
 title: Toothpaste Kisses
 artist: Maccabees
+genre: indie
 tags: [2010s, indie, pop]
 ---
-C#m7 x46454
-A    577655
-E    x79997
-Bm   x24432
-F#   244322
-G    355433
-D7   x57575
 
+Chords:
+C#m7     x46454
+A        577655
+E        x79997
+Bm       x24432
+F#       244322
+G        355433
+D7       x57575
 
 [Intro]
 A C#m7 A C#m7 D7 D7

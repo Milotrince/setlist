@@ -1,6 +1,7 @@
 ---
 title: Couch Potato
 artist: Jakubi
+genre: funk & disco
 tags: [2010s, funk]
 ---
 
@@ -21,7 +22,7 @@ Her wage and mind is way low
 Pops' little girl
                          D#
 But he ain't to proud to say, though
- 
+
 [Pre-Chorus]
 Now I'm sayin'
         Cm             Fm
@@ -36,7 +37,7 @@ So can you tell me
 how the hell I'm gon'
         D#                 Cm
 How the hell I'm gon' stop her?
- 
+
 [Verse]
 (Cm)                 Fm
 But she don't really show
@@ -52,7 +53,7 @@ Baby that ain't how it goes
 But she know daddy be mad
                     D#
 only when her daddy knows
- 
+
 [Pre-Chorus]
 Now I'm sayin'
          Cm           Fm
@@ -67,7 +68,7 @@ So can you tell me
 how the hell I'm gon'
         D#                 Cm
 How the hell I'm gon' stop her?
- 
+
 [Chorus]
 Fm                           A#
 See, I ain't gon' to dwell on nothin'
@@ -83,7 +84,7 @@ D#                    Cm
 I ain't gon' dwell on Living that life
 Fm                     Gm
 That they wanted me to live no oh oh
- 
+
 [Verse]
                     Cm
 Can everybody shout hey-oh
@@ -99,12 +100,12 @@ He loves what she does
 When she does what she loves
                    A#                          D#
 Now they got this feelin' that this just might work
- 
+
 [Pre-Chorus]
 Singin'
           Cm            Fm
 how they hell they gon' stop us
- 
+
 Can you tell me
          A#             D#
 are they ever gon' stop us
@@ -115,7 +116,7 @@ Tell me
 They ain't ever gon', girl
            D#             Cm
 They ain't ever gon' stop us
- 
+
 [Chorus]
 Fm                            A#
 Said I ain't gon' to dwell on nothin'
@@ -163,11 +164,11 @@ Are they ever gonna stop us
 (Hell no)
                        A#
 They ain't ever gonna stop us
- 
+
 (Hell no)
 Gm
 Stop us, no oh
- 
+
 [Verse]
 Fm                            A#
 Said I ain't gon' to dwell on nothin'

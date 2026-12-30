@@ -1,8 +1,10 @@
 ---
 title: Someone To You
 artist: Banners
+genre: pop
 tags: [2010s, pop]
 ---
+
 [Intro]
  D  A  Bm  G
 
@@ -42,6 +44,7 @@ I wanna be the one you're calling
 Cause I believe that you could lead the way
 
 [Pre-Chorus] D A Bm G
+
 [Chorus] D A Bm G
 
 [Bridge] D A Bm G
@@ -50,4 +53,5 @@ The setting sun above it all
 I just wanna be somebody to you
 
 [Pre-Chorus] D A Bm G
+
 [Chorus] D A Bm G

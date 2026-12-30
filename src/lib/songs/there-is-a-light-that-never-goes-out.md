@@ -1,6 +1,7 @@
 ---
 title: There Is a Light That Never Goes Out
 artist: The Smiths
+genre: rock
 tags: [alt rock, 1980s, imo2025]
 ---
 

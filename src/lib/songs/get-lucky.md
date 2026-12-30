@@ -1,19 +1,17 @@
 ---
 title: Get Lucky
 artist: Daft Punk
+genre: funk & disco
 tags: [2010s, funk]
 ---
 
 Capo 2
- 
+
 [Intro]
- 
 | Am | C | Em | D |
 | Am | C | Em | D |
- 
- 
+
 [Verse]
- 
 [ D ]                     Am
    Like the legend of the phoenix
 C                 Em
@@ -22,10 +20,8 @@ D                       Am
   What keeps the planet spinning
 C                      Em        D
   The force from the beginning
- 
- 
-[Pre-chorus]
- 
+
+[Pre-Chorus]
 Am             C
 We've come too far
         Em        D
@@ -34,10 +30,8 @@ To give up who we are
 So let's raise the bar
         Em          D
 And our cups to the stars
- 
- 
+
 [Chorus]
- 
 Am
  She's up all night till the sun
 C
@@ -62,13 +56,10 @@ Em
  We're up all night to get lucky
 D
  We're up all night to get lucky
- 
+
 | Am | C | Em | D |
- 
- 
+
 [Verse]
- 
- 
 [ D ]                 Am
    The present has no ribbon
 C                    Em
@@ -77,10 +68,8 @@ D                  Am
   What is this I'm feeling?
 C                           Em        D
   If you want to leave, I'm with it
- 
- 
-[Pre-chorus]
- 
+
+[Pre-Chorus]
 Am             C
 We've come too far
         Em        D
@@ -89,10 +78,8 @@ To give up who we are
 So let's raise the bar
         Em          D
 And our cups to the stars
- 
- 
+
 [Chorus]
- 
 Am
  She's up all night till the sun
 C
@@ -117,9 +104,7 @@ Em
  We're up all night to get lucky
 D
  We're up all night to get lucky
- 
- 
- 
+
 Am
  We're up all night to get
 C
@@ -128,8 +113,7 @@ Em
  We're up all night to get
 D
  We're up all night to get
- 
- 
+
 Am
  We're up all night to get back together
 C
@@ -138,7 +122,7 @@ Em
  We're up all night to get funky
 D
  We're up all night to get lucky
- 
+
 Am
  We're up all night to get lucky
 C
@@ -147,10 +131,8 @@ Em
  We're up all night to get lucky
 D
  We're up all night to get lucky
- 
- 
-[Pre-chorus]
- 
+
+[Pre-Chorus]
 Am             C
 We've come too far
         Em        D
@@ -159,10 +141,8 @@ To give up who we are
 So let's raise the bar
         Em          D
 And our cups to the stars
- 
- 
+
 [Chorus]
- 
 Am
  She's up all night till the sun
 C
@@ -179,7 +159,7 @@ Em
  We're up all night for good fun
 D
  We're up all night to get lucky
- 
+
 Am
  We're up all night to get lucky
 C
@@ -188,7 +168,7 @@ Em
  We're up all night to get lucky
 D
  We're up all night to get lucky
- 
+
 Am
  We're up all night to get lucky
 C
@@ -197,11 +177,7 @@ Em
  We're up all night to get lucky
 D
  We're up all night to get lucky
- 
- 
+
 [Outro]
- 
 | Am | C | Em | D |
 (repeat and fade)
- 
- 

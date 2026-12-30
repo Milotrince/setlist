@@ -1,18 +1,17 @@
 ---
 title: 50 Ways To Say Goodbye
 artist: Train
+genre: pop
 tags: [2010s, pop]
 ---
 
 Capo 4
 
- 
 [Intro]
 Bm         Em
 A          D
 G          Em            F#
- 
- 
+
 [Verse]
 Bm          Em
 My heart is paralyzed
@@ -26,10 +25,9 @@ A             D
 That it's not you, it's me
 G              Em             F#
 You're leaving now for my own good
- 
+
 That's cool but if my friends ask where you are I'm gonna say
- 
- 
+
 [Chorus]
          G
 She went down in an airplane
@@ -47,14 +45,13 @@ A          Bm                A
 I returned everything I ever bought her
 G                        D      F#
 Help me, help me I'm all out of lies
- 
+
 And ways to say you died
- 
+
 Bm         Em
 A          D
 G          Em            F#
- 
- 
+
 [Verse]
 Bm             Em
 My pride still feels the sting
@@ -68,10 +65,9 @@ A         D
 Not super minivan
 G             Em              F#
 How could you leave on Yom Kippur
- 
+
 That's cool but if my friends ask where you are I'm gonna say
- 
- 
+
 [Chorus]
         G
 She was caught in a mudslide
@@ -89,14 +85,13 @@ A                     Bm        A
 Danced to death at an east side nightclub
 G                        D      F#
 Help me, help me I'm all out of lies
- 
+
 And ways to say you died
- 
+
 Bm         Em
 A          D
 G          Em            F#          G
- 
- 
+
 [Bridge]
   A
 I wanna live a thousand lives with you
@@ -104,13 +99,12 @@ I wanna live a thousand lives with you
 I wanna be the one you're dying to
 A      G
 Love...but you don't want to
- 
+
 F#
 That's cool but if my friends ask where you are I'm gonna say
 F#
 That's cool but if my friends ask where you are I'm gonna say
- 
- 
+
 [Chorus]
          G
 She went down in an airplane
@@ -144,8 +138,8 @@ A                     Bm        A
 Danced to death at an east side nightclub
 G                        D      F#
 Help me, help me I'm all out of lies
- 
+
 And ways to say you died
- 
+
 F#     D      A
 G      D      A

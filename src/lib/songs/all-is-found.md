@@ -1,6 +1,7 @@
 ---
 title: All Is Found
 artist: Frozen 2
+genre: soundtrack
 tags: [2010s, movie, folk]
 ---
 

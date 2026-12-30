@@ -1,6 +1,7 @@
 ---
 title: One Call Away
 artist: Charlie Puth
+genre: pop
 tags: [2010s, pop]
 ---
 
@@ -13,7 +14,7 @@ I'll be there to save the day
 Superman got nothing on me
          F   F/G    C
 I'm only one call away
- 
+
 [Verse 1]
 Am           G            C      F
    Call me, baby, if you need a friend
@@ -23,13 +24,13 @@ Am         G              C
 C'mon, c'mon, c'mon
          G              C       F
 Reaching out to you, so take a chance
- 
-[Pre-chorus]
+
+[Pre-Chorus]
    F
 No matter where you go
     G
 You know you're not alone
- 
+
 [Chorus]
          C   G      Am7
 I'm only one call away
@@ -39,7 +40,7 @@ I'll be there to save the day
 Superman got nothing on me
          F   F/G    C
 I'm only one call away
- 
+
 [Verse 2]
 Am        G                C        F
    Come along with me and don't be scared
@@ -53,13 +54,13 @@ You and me can make it anywhere
 But for now, we can stay here for a while
           Am            G             C     F
 Cause you know, I just wanna see you smile
- 
+
 [Pre-Chorus]
    F
 No matter where you go
     G
 You know you're not alone
- 
+
 [Chorus]
          C   G      Am7
 I'm only one call away
@@ -69,7 +70,7 @@ I'll be there to save the day
 Superman got nothing on me
          F   F/G    C
 I'm only one call away
- 
+
 [Bridge]
                 F    Am        G
 And when you're weak I'll be strong
@@ -81,7 +82,7 @@ Now don't you worry, it won't be long
 Darling, and when you feel like hope is gone
      G
 Just run into my arms
- 
+
 [Chorus]
          C   G      Am7
 I'm only one call away
@@ -99,4 +100,3 @@ Superman got nothing on me
 I'm only one call away
          F   F/G      C
 I'm only one call away
- 

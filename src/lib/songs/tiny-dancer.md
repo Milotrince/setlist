@@ -1,6 +1,7 @@
 ---
 title: Tiny Dancer
 artist: Elton John
+genre: rock
 tags: [1970s, rock]
 ---
 

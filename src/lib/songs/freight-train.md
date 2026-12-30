@@ -1,6 +1,7 @@
 ---
 title: Freight Train
 artist: Elizabeth Cotten
+genre: folk
 tags: [1960s, folk, tab]
 ---
 

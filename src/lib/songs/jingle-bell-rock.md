@@ -1,13 +1,15 @@
 ---
 title: Jingle Bell Rock
 artist: Bobby Helms
+genre: christmas
 tags: [christmas]
 ---
+
 [Intro] A
 
 [Verse 1]
 D            Dmaj7        D6          D
-Jingle bell, jingle bell, jingle bell rock 
+Jingle bell, jingle bell, jingle bell rock
                        Em           A7
 Jingle bells swing and jingle bells ring
 Em          A7         Em         A7   A                  Em    A7
@@ -38,7 +40,9 @@ G       Gm            E7       Gm    Em          A           D
 Mix and mingle in the jingling beat;  That's the jingle bell rock
 
 [Verse 4] same as [Verse 2]
+
 [Chorus]
+
 [Outro]
 D        Dmaj7         D6           D
 Giddy-up jingle horse, pick up your feet

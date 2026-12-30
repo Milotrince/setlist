@@ -1,6 +1,7 @@
 ---
 title: The Adults Are Talking
 artist: The Strokes
+genre: indie
 tags: [2010s, indie, rock]
 ---
 
@@ -8,12 +9,11 @@ tags: [2010s, indie, rock]
 Gm  C7  F  Bbmaj7
 Gm  C7  F
 
-
 [Verse 1]
              F
 They've been saying
                 Dm
-"You‘re sophisticated"
+"You're sophisticated"
            F
 They're complaining
        Dm
@@ -27,14 +27,13 @@ Say it after me
              C7/E
 Say it after me
 
-
 [Verse 2]
           F
 They will blame us
             Dm
 Crucify and shame us
          F
-We can‘t help it
+We can't help it
             Dm
 If we are a problem
        F
@@ -46,10 +45,9 @@ I'm climbing up your wall
                      C7/E
 Climbing up your wall
 
-
 [Chorus]
 Gm
-Don‘t go there 'cause you'll never return
+Don't go there 'cause you'll never return
            C7
 I know you think of me when you think of her
              F
@@ -65,12 +63,10 @@ Because you're all confused 'cause you want me to
              Bbmaj7
 But then you want me to do the same as you
 
-
 [Instrumental]
 F  Dm  x3
 
 C/E C7/E
-
 
 [Verse 3]
           F
@@ -90,10 +86,9 @@ Information's here
               C7/E
 Here and everywhere
 
-
 [Chorus 2]
 Gm
-Don‘t go there 'cause you'll never return
+Don't go there 'cause you'll never return
            C7
 I know you think of me when you think of her
              F
@@ -109,7 +104,6 @@ Because you're all confused 'cause you want me to
              Bbmaj7
 But then you want me to do it the same way as you
 
-
 [Bridge]
 Gm                     C7
 I don't - I don't want anything
@@ -124,7 +118,6 @@ F       Bbmaj7
 Gm
 You
 
-
 [Break]
     C7   F  Bbmaj7
 Ahh --      oooh
@@ -134,12 +127,11 @@ Gm  C7  F  Bbmaj7  x2
 Gm  C7  F             Bbmaj7
          Stockholders
 
-
 [Outro]
 Gm                      C7
 Same shit different life
                        F
-I‘ll get it right some time
+I'll get it right some time
             Bbmaj7
 Maybe not tonight
             Gm

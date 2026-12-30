@@ -1,8 +1,10 @@
 ---
 title: Let Her Go
 artist: Passenger
+genre: folk
 tags: [2010s, indie, folk]
 ---
+
 Capo 7
 
 [Intro] F F F G Am Am G G x4
@@ -48,7 +50,6 @@ Well you see her when you fall asleep, But never to touch and never to keep
 'Cause you loved her too much, And you dived too deep
 
 [Chorus]
-
 
 [Bridge] Am   F   G   Em; Am   F   G  x4
 And you let her go, Ooooo ooooo oooooo x2

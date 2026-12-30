@@ -1,8 +1,10 @@
 ---
 title: Rockin Around the Christmas Tree
 artist: Brenda Lee
+genre: christmas
 tags: [christmas]
 ---
+
 [Intro] G Em C D
 
 [Verse 1]

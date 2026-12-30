@@ -1,13 +1,16 @@
 ---
 title: Bulletproof
 artist: La Roux
+genre: electronic
 tags: [2000s, pop]
 ---
+
 Capo 4
+
 [Intro] Bm E G Bm x2
 
 [Verse]
-Bm							    E
+Bm                                                          E
 Been there, done that, messed around; I'm having fun don't put me down
      G                             Bm
 I'll never let you sweep me off my feet
@@ -19,7 +22,7 @@ My informations' just not going in
 Burnin' bridges shore to shore; I'll break away from something more
     G                                Bm
 I'm not turned on to love until it's cheap
-Bm							    E
+Bm                                                          E
 Been there, done that, messed around; I'm having fun don't put me down
      G                             Bm
 I'll never let you sweep me off my feet
@@ -49,6 +52,7 @@ G                             Bm
 All you do is fill me up with doubt
 
 [Chorus] x2 (second time maybe -> baby)
+
 [Outro]
 A    Bm   D    E  G     Bm
 This time I'll be bulletproof  x2

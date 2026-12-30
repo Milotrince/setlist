@@ -1,6 +1,7 @@
 ---
 title: Pet
 artist: 10cm
+genre: kpop
 tags: [kpop]
 ---
 
@@ -44,6 +45,7 @@ G-/C    A-/D   DM7-/A
 나를 혼자 남겨 두진 마 나를 방치 하지마
 
 [Chorus]
+
 [Interlude] G-/C  A-/D  DM7-/A  Bm7-F#  x3
      Em7-/B                 A-/D        (B10-B10-e12)
 나를 혼자 남겨 두지 마 나를 방치 하지마
@@ -51,6 +53,6 @@ G-/C    A-/D   DM7-/A
 [Chorus]
 
 [Outro]
-   Em7b5     Dm7        Em7b5     Dm7 
+   Em7b5     Dm7        Em7b5     Dm7
 또 어딜 가게 이 밤에 나 외롭단 말야
 그럼 나도 데리고 가 나 무섭단 말야

@@ -8,7 +8,7 @@
 
   const searchQuery = writable("");
   const includeTags = writable([]);
-  const excludeTags = writable(["christmas"]);
+  const excludeTags = writable([]);
 
   const displaySongs = derived(
     [searchQuery, includeTags, excludeTags],
@@ -29,6 +29,34 @@
         return matchesQuery && matchesIncludeTags && matchesExcludeTags;
       })
   );
+
+  const genreOrder = [
+    "rock",
+    "indie",
+    "folk",
+    "country",
+    "pop",
+    "kpop",
+    "jpop",
+    "cpop",
+    "r&b",
+    "funk & disco",
+    "electronic",
+    "reggae",
+    "jazz",
+    "classical",
+    "soundtrack",
+    "christmas",
+  ];
+  // Genres missing from genreOrder go last.
+  const genres = [...new Set([...genreOrder, ...songs.map((song) => song.genre)])];
+
+  $: groups = genres
+    .map((genre) => ({
+      genre,
+      songs: $displaySongs.filter((song) => song.genre === genre),
+    }))
+    .filter((group) => group.songs.length);
 </script>
 
 <svelte:head>
@@ -74,7 +102,14 @@
     </div>
   </div>
 {/if}
-<SongList songs={$displaySongs}></SongList>
+<div class="groups">
+  {#each groups as { genre, songs } (genre)}
+    <section>
+      <h2>{genre}</h2>
+      <SongList {songs}></SongList>
+    </section>
+  {/each}
+</div>
 
 <style lang="sass">
   .search
@@ -82,6 +117,18 @@
   @media (min-width: 769px)
     .search
       width: 400px
+  .groups
+    columns: 450px
+    column-gap: 16px
+    margin-top: 20px
+  section
+    break-inside: avoid
+  h2
+    font-size: 1em
+    line-height: 22px
+    margin: 0
+    + :global(ul)
+      margin: 8px 0 20px
   .small
     font-size: 0.8em
 </style>

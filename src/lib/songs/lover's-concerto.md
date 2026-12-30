@@ -1,8 +1,10 @@
 ---
 title: Lover's Concerto
 artist: The Toys
+genre: pop
 tags: [1960s, pop, lullaby]
 ---
+
 [Verse 1]
 C                 Em         F     G7            C  Am
 How gentle is the rain, that falls softly on the meadow.
@@ -16,7 +18,7 @@ C                      Em        F   G7                C    Am
 You'll hold me in your arms, and say once again you'll love me.
 Dm7 G7                C     Am              Dm7 G7            C
 And that your love is true, everything will be  just as wonderful.
- 
+
 [Interlude]
    C                 Em                F                 G
 e|-----------------|-0-----1-0-------|-----------------|-----------------|
@@ -25,7 +27,7 @@ G|-----0---0-------|---0-------0---0-|-----------2-----|-----0-----------|
 D|---2---2---------|-----------------|-----3---3-------|---0---0---0---0-|
 A|-3---------------|-----------------|---3---3---------|-----------------|
 E|-----------------|-0---------------|-1---------------|-3---------------|
- 
+
 [Verse 2]
 C                Em        F    G7           C Am
 Now, I belong to you, from this day until forever.
@@ -39,9 +41,10 @@ C                      Em        F   G7                C    Am
 You'll hold me in your arms, and say once again you'll love me.
 Dm7 G7                C     Am                    Dm7 G7            C   G7
 And that your love is true, everything will be  just as wonderful.
- 
+
 [Interlude]
-[Outro] 
+
+[Outro]
    C                 Em                F                 G                 C
 e|-----------------|-0-----1-0-------|-----------------|-------0-1--0----|-0-|
 B|-1---------3-1-3-|-----0-------3---|-1-------------1-|-3-------------3-|-1-|

@@ -1,8 +1,10 @@
 ---
 title: Take Me Home, Country Roads
 artist: John Denver
+genre: country
 tags: [1970s, country]
 ---
+
 [Intro] A
 
 [Verse 1]
@@ -19,7 +21,7 @@ Younger than the mountains, growin' like a breeze.
 A                      E
 Country roads, take me home,
        F#m       D
-To the place I belong: 
+To the place I belong:
      A                  E
 West Virginia, mountain momma,
         D             A

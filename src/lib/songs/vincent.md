@@ -1,6 +1,7 @@
 ---
 title: Vincent
 artist: Don McLean
+genre: folk
 tags: [1970s, folk]
 ---
 

@@ -1,15 +1,18 @@
 ---
 title: Mattress / 매트리스
 artist: 10cm
+genre: kpop
 tags: [2020s, kpop]
 ---
-FM7   x 8 10 9 10 x
-Em7   x7978x
-Dm7   x5756x
-CM7   x3545x or 8x998x
-F/G   x 10 10 10 10 x
-A7    5x565x
-G9    x 10 x 10 10 10
+
+Chords:
+FM7      x8⑽9⑽x
+Em7      x7978x
+Dm7      x5756x
+CM7      x3545x or 8x998x
+F/G      x⑽⑽⑽⑽x
+A7       5x565x
+G9       x⑽x⑽⑽⑽
 
 [Verse 1] FM7 Em7 Dm7 CM7
 오늘밤 너는 나와 이불 속에 들어가
@@ -17,7 +20,7 @@ G9    x 10 x 10 10 10
 웃음을 참지 못하고 먼저 깜빡인 사람
 그사람이 졌으니까 마실 것 좀 가져와
 
-      FM7 Em7      Dm7 CM7  
+      FM7 Em7      Dm7 CM7
 새로 산 침대와 그 속의 우리가
       FM7 Em7  Dm7
 세상의 전부인 거라면

@@ -1,14 +1,15 @@
 ---
 title: Piano Man
 artist: Billy Joel
+genre: rock
 tags: [1970s, folk, rock]
 ---
 
-[Prelude] Dm7  %  Ddim  % 
+[Prelude] Dm7  %  Ddim  %
 
 [Intro]
- C  G/B  F/A  C/G ;  Fmaj7  C/E  D  G 
- C  G/B  F/A  C/G ;  F  F/G 
+ C  G/B  F/A  C/G ;  Fmaj7  C/E  D  G
+ C  G/B  F/A  C/G ;  F  F/G
 
 [Turnaround] C  F/C  G/C  F C/E G/D  x2
 
@@ -22,7 +23,8 @@ There's an old man sitting next to me
        F           F/G       C
 Makin' love to his tonic and gin
 
-[Interlude]  C  G/B  F/A  C/G ;   F  F/G  C  %  F/C  % 
+[Interlude]  C  G/B  F/A  C/G ;   F  F/G  C  %  F/C  %
+
 [Verse 2]
           C            G/B       F/A      C/G
 He says, "Son, can you play me a memory
@@ -49,10 +51,9 @@ Well, we're all in the mood for a melody
     F             F/G       C
 And you've got us feelin' alright
 
-[Interlude] C  G/B  F/A  C/G ;  F  F/G 
+[Interlude] C  G/B  F/A  C/G ;  F  F/G
 
 [Turnaround] C  F/C  G/C  F C/E G/D  x2
-
 
 [Verse 3] C  G/B  F/A  C/G ; F  C/E  D  G  C  G/B  F/A  C/G ; F  F/G  C  C
 Now John at the bar is a friend of mine
@@ -67,13 +68,14 @@ As the smile ran away from his face
 If I could get out of this place"
 
 [Bridge]
+
 [Verse 5]
 Now Paul is a real estate novelist
 Who never had time for a wife
 And he's talkin' with Davy, who's still in the Navy
 And probably will be for life
 
-[Interlude] C  G/B  F/A  C/G ; F  F/G  C  %  F/C  % 
+[Interlude] C  G/B  F/A  C/G ; F  F/G  C  %  F/C  %
 
 [Verse 6]
 And the waitress is practicing politics
@@ -83,11 +85,13 @@ But it's better than drinkin' alone
 
 [Solo]
  Am  Am/G  D7/F#  F  x2
- Am  Am/G  D7/F#  % 
- G  G/F  G/E  G/D 
+ Am  Am/G  D7/F#  %
+ G  G/F  G/E  G/D
 
 [Chorus]
-[Interlude] C  G/B  F/A  C/G ; F  F/G 
+
+[Interlude] C  G/B  F/A  C/G ; F  F/G
+
 [Turnaround] C  F/C  G/C  F C/E G/D x2
 
 [Verse 7]
@@ -103,7 +107,9 @@ And they sit at the bar and put bread in my jar
 And say, "Man, what are you doin' here?"
 
 [Bridge]
+
 [Chorus]
+
 [Outro]
- C  G/B  F/A  C/G ; F  F/G 
+ C  G/B  F/A  C/G ; F  F/G
  C  F/C  G/C  F C/E G/D  x2  C  (ritardando)

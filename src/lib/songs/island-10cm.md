@@ -1,6 +1,7 @@
 ---
 title: Island
 artist: 10cm
+genre: kpop
 tags: [kpop]
 ---
 
@@ -49,6 +50,6 @@ F#M7                Fm7                        D#m7        G#            C#M7
 참아 봐도  조절이 안돼 어느새 나도 웃고 있네
 
 [Outro] x2
-         F#M7      Fm7         D#m7      C#m7        F#M7   Fm7     D#m7   C#M7  
+         F#M7      Fm7         D#m7      C#m7        F#M7   Fm7     D#m7   C#M7
 눈 앞에는  네가 있고  거리는 너무나 조용해   하루 종일  내 얼굴은 웃고 있는데
 눈 앞에는  네가 있고  세상은 너무나 평온해   하루 종일  내 얼굴은 웃고 있는데

@@ -1,9 +1,19 @@
 ---
 title: Life's for the Living
 artist: Passenger
+genre: folk
 tags: [2010s, indie, folk]
 ---
+
 Capo 7
+
+Chords:
+C/B      x22010
+Em7      020030
+Gadd4    320013
+Fmaj7    103210
+C7       030010
+
 [Intro] Am Dm C ; G C C/B ; Am Dm C ; G Gadd4 G
 
 [Verse 1]
@@ -11,11 +21,6 @@ Capo 7
 Well, grey clouds wrapped round the town like elastic
  G                            C         C/B
 Cars stood like toys made of Taiwanese plastic
-C/B   x22010
-Em7   020030
-Gadd4 320013
-Fmaj7 103210 
-C7    030010  
 
     Am                          Fmaj7                G    Gadd4  G
 The boy laughed at the spastic dancing around in the rain
@@ -59,7 +64,6 @@ While pigeons pecked drains, sparks flew like planes
 The rain showed the rainbows in the oil stains
        Am                       Fmaj7                G   Gadd4  G
 And we all had new iPhones but no one had no one to call
-
 
 [Bridge 2]
     F                       G

@@ -1,6 +1,7 @@
 ---
 title: Talk It Up
 artist: Sammy Rae
+genre: indie
 tags: [2020s, indie, jazz]
 ---
 
@@ -8,7 +9,7 @@ tags: [2020s, indie, jazz]
 D7sus
 G       Em7
 G       Em7
- 
+
 [Verse 1]
 G                  Gmaj7
 Smoky walls, dusty halls, no one calls
@@ -28,7 +29,7 @@ Reading books about self help
 Working late on Saturdays
           Am                    Am7b5
 'Less she got something at stake
- 
+
 [Verse 2]
 G                            Gmaj7
 For heaven's sake, keep him awake, make no mistake
@@ -50,7 +51,7 @@ He's proving everybody wrong
 Any day now, it won't be long
    Am7b5
 So listen when I say
- 
+
 [Chorus]
 G
 Don't you stop it now, c'mon and
@@ -68,10 +69,10 @@ C
 Captain, how can you be so sure?
 Am7b5
 Talking up what I came here for
- 
+
 [Instrumental]
 G    G9    C    D7sus
- 
+
 [Verse 3]
          G                              Gmaj7
 I've been holding my own, my rag and bone, lock up alone
@@ -93,7 +94,7 @@ I got sugar on my skin
 And I got nowhere to begin
   Am7b5
 So listen and I'll say
- 
+
 [Chorus]
 G
 Don't you stop it now, c'mon
@@ -111,10 +112,10 @@ C
 Captain, how can you be so sure?
 Am7b5
 Talking up what I came here for
- 
+
 G    G9    C    Am7b5
 G    G9    C    Am7b5
- 
+
 [Bridge]
         Am7
 See you get what you put in
@@ -126,7 +127,7 @@ If you're just dipping your foot in
 Because you don't wanna get wet
         Cmaj7                Am7b5
 And you ain't made it big yet
- 
+
 [Chorus]
 G                G9
 Don't you stop it

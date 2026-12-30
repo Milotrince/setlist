@@ -1,6 +1,7 @@
 ---
 title: Sunday Morning
 artist: Maroon 5
+genre: pop
 tags: [2000s, pop]
 ---
 
@@ -17,14 +18,12 @@ And I would gladly hit the road get up and go if I knew
 That someday it would lead me back to you
 That someday it would lead me back to you
 
-
 [Chorus]  Dm7  G7  C
 That may be all I   need
 In darkness she is all I see
 Come and rest your bones with  me
 Driving slow on Sunday morning
 And I never want to leave
-
 
 [Verse 2] Dm7  G7  C
 Fingers trace your every outline

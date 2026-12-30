@@ -1,8 +1,10 @@
 ---
 title: Lost Stars
 artist: Keira Knightley
+genre: pop
 tags: [2010s, pop, rainy]
 ---
+
 Capo 1
 
 [Intro] Fmaj7
@@ -42,6 +44,7 @@ Turn the page maybe we'll find a brand new ending
 Where we're dancing in our tears
 
 [Chorus]
+
 [Bridge]
 Fmaj7                        Cmaj7
 I thought I saw you out there crying

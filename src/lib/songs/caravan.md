@@ -1,9 +1,12 @@
 ---
 title: Caravan
 artist: Passenger
+genre: folk
 tags: [2000s, indie, folk]
 ---
+
 Capo 5
+
 [Intro] Am  C  G  C ; F  C  F
 
 [Verse]

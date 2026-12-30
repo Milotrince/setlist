@@ -1,6 +1,7 @@
 ---
 title: Cat / 고양이
-artist: Sunwoo Jung-a / 선우정아 
+artist: Sunwoo Jung-a / 선우정아
+genre: kpop
 tags: [2020s, kpop]
 ---
 

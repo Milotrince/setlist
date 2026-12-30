@@ -1,8 +1,10 @@
 ---
 title: Feliz Navidad
 artist: José Feliciano
+genre: christmas
 tags: [christmas]
 ---
+
 [Intro] G C D G   x2
 
 [Verse] x2
@@ -24,4 +26,5 @@ Em                   C
  From the bottom of my heart.
 
 [Verse] x2
+
 [Chorus] x2

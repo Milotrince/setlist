@@ -7,6 +7,8 @@
     scrollSpeedStore,
     sharpStore,
     instrumentTuningStore,
+    lyricsOnlyStore,
+    scriptStore,
   } from "$lib/stores.js";
   import { onMount } from "svelte";
   export let data;
@@ -99,7 +101,7 @@
   <meta property="og:title" content={data.meta.title} />
 </svelte:head>
 
-<div>
+<div class="controls">
   <StoreControl
     label="columns"
     store={columnsStore}
@@ -134,13 +136,32 @@
   >
     <button on:click={() => (scroll = !scroll)}>{scroll ? "⏸︎" : "▸"}</button>
   </StoreControl>
-  <div class="tuning-control">
+  <div class="control">
     <div class="label">tuning</div>
-    <select class="tuning-select" value={tuning} on:change={onTuningSelectChange}>
+    <select value={tuning} on:change={onTuningSelectChange}>
       {#each tunings as t}
         <option value={t}>{t}</option>
       {/each}
     </select>
+  </div>
+  {#if data.meta.romanized}
+    <div class="control">
+      <div class="label">script</div>
+      <select bind:value={$scriptStore}>
+        <option value="romanized">romanized</option>
+        <option value="original">original</option>
+        <option value="both">both</option>
+      </select>
+    </div>
+  {/if}
+  <div class="control">
+    <div class="label">lyrics only</div>
+    <button
+      class="lyrics-toggle"
+      aria-pressed={$lyricsOnlyStore}
+      on:click={() => lyricsOnlyStore.update((b) => !b)}
+      >{$lyricsOnlyStore ? "on" : "off"}</button
+    >
   </div>
 </div>
 
@@ -161,7 +182,7 @@
     {/each}
   </div>
 
-  <div style={`font-size: ${fontSize}rem; column-count: ${columns}`}>
+  <div class={`script-${$scriptStore}`} class:lyrics-only={$lyricsOnlyStore} style={`font-size: ${fontSize}rem; column-count: ${columns}`}>
     <!-- svelte-ignore a11y-no-static-element-interactions -->
     <div class:editing={editable} on:dblclick={() => (editable = !editable)} contenteditable={editable}>
       <svelte:component this={data.content} />
@@ -170,15 +191,33 @@
 </article>
 
 <style lang="sass">
-  .label
-    display: inline-block
-    width: 90px
-    text-align: right
+  .controls
+    display: grid
+    gap: 5px
+    margin: 20px 0 28px
+    font-size: 16px
+    :global(.control)
+      display: flex
+      align-items: center
+      gap: 6px
+    :global(.label)
+      width: 90px
+      text-align: right
+    :global(.value)
+      width: 28px
+      text-align: center
+    :global(button), select
+      min-width: 30px
+      height: 26px
+      padding: 0 6px
+      font-size: inherit
+    // Line up with the buttons, which come after the value.
+    select, .lyrics-toggle
+      margin-left: 34px
+    .lyrics-toggle
+      min-width: 44px
   .artist
     text-decoration-color: $primary
   .editing
     color: var(--subtext)
-  .tuning-control
-    .tuning-select
-      margin-left: 30px
 </style>

@@ -1,6 +1,7 @@
 ---
 title: Autumn Leaves
 artist: Joseph Kosma
+genre: jazz
 tags: [jazz]
 ---
 
@@ -13,8 +14,7 @@ Cmaj7         F#m7b5
    The autumn leaves
 B7           Em
    Of red and gold
- 
- 
+
 Em             Am7
    I see your lips
 D7             Gmaj7
@@ -23,8 +23,7 @@ Cmaj7          F#m7b5
    The sunburned hands
 B7           Em
    I used to hold
- 
- 
+
 Em           F#m7b5
    Since you went away
 B7              Em
@@ -43,15 +42,13 @@ F#m7b5            B7
    When autumn leaves
 B7         Em
    Start to fall
- 
- 
-[Instrumental] (x2)
+
+[Instrumental] x2
 Em            Am7
 D7            Gmaj7
 Cmaj7         F#m7b5
 B7           Em
- 
- 
+
 Em           F#m7b5
    Since you went away
 B7              Em
@@ -80,8 +77,7 @@ F#m7b5            B7
    When autumn leaves
 B7         Em
    Start to fall
- 
- 
+
 [Outro]
 Em            Am7
 D7            Gmaj7

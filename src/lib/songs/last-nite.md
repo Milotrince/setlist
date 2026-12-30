@@ -1,6 +1,7 @@
 ---
 title: Last Nite
 artist: The Strokes
+genre: indie
 tags: [2010s, indie, rock]
 ---
 
@@ -34,7 +35,6 @@ And I don't know why
         Em           Dm
 I keep walking for miles
 
-
 [Chorus]
  F                        G
 But the people they don't understand
@@ -44,7 +44,6 @@ No, girlfriends, they can't understand
 Your grandsons, they won't understand
  F                                 G
 On top of this, I ain't ever gonna understand
-
 
 [Verse 2]
 C
@@ -64,10 +63,8 @@ It was a great big lie
       Em           Dm
 As I left that night, yeah
 
-
 [Solo]
 C F G
-
 
 [Chorus]
     F                  G
@@ -78,7 +75,6 @@ No, girlfriends, they don't understand
 In spaceships, they won't understand
     F                      G
 And me, I ain't ever gonna understand
-
 
 [Verse 3]
 C
@@ -97,7 +93,6 @@ Oh, little girl, I don't care no more
 I know this for sure
             Em       Dm
 I'm walking out that door, yeah
-
 
 [Outro]
 C F G

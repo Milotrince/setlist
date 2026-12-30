@@ -1,12 +1,13 @@
 ---
 title: "Weight Of The World (NieR: Automata)"
 artist: Keiichi Okabe
+genre: soundtrack
 tags: [2010s, game]
 ---
 
 [Intro]
 Am7 F x2
- 
+
 [Verse]
 Am7
 I feel like I'm losing hope
@@ -20,7 +21,7 @@ F
 Silence starts to overflow
    C               G
 My cries are inconspicuous
- 
+
 [Pre-Chorus]
          Am7  G       C         F
 Tell me, God, are you punishing me?
@@ -32,10 +33,10 @@ This is my redemption song
 I need you more than ever right now
         Esus    E7
 Can you hear me now?
- 
+
 [Chorus]
        Am7
-‘Cause we're gonna shout it loud
+'Cause we're gonna shout it loud
   F
 Even if our words seem meaningless
               C                          G       E7
@@ -46,13 +47,13 @@ I wish that someway, somehow
 That I can save everyone of us
         C                             G
 But the truth is that I'm only one girl
- 
+
 [Bridge]
            Am7            G              F             G
 Maybe if I keep believing my dreams will come to life
         Am
 Come to life…
- 
+
 [Verse]
 Am7
 After all I've had to face
@@ -66,23 +67,23 @@ F
 Signs of war have still remained
     C            G
 And life, has become my enemy
- 
+
 [Chorus]
 N.C.
-‘Cause we're gonna shout it loud
- 
+'Cause we're gonna shout it loud
+
 Even if our words seem meaningless
- 
+
 It's like I'm carrying the weight of the world
- 
+
 I wish that someway, somehow
- 
+
 That I can save everyone of us
- 
+
 But the truth is that I'm only one girl
 G
        Am7
-‘Cause we're gonna shout it loud
+'Cause we're gonna shout it loud
   F
 Even if our words seem meaningless
               C                          G       E7
@@ -93,7 +94,7 @@ I wish that someway, somehow
 That I can save everyone of us
         C                             G
 But the truth is that I'm only one girl
- 
+
 [Outro]
            Am7            G              F             G
 Maybe if I keep believing my dreams will come to life

@@ -1,12 +1,12 @@
 ---
 title: Marks to Prove It
 artist: Maccabees
+genre: indie
 tags: [2010s, indie, rock]
 ---
 
 [Intro]
 G G G F
-
 
 [Verse]
 G
@@ -26,13 +26,11 @@ Too complicated
 F
 Too complex to talk to anybody
 
-
 [Chorus]
 Dm/A                                   Em/B
 Marks to prove it, got the marks to prove it        (Rolling shadow)
 Dm/A                                     Em/B
 Marks to prove it, got the marks to prove it        (Fallen arrow)
-
 
 [Verse]
 G
@@ -52,7 +50,6 @@ Clouds and rain
 F
 And no one cares 'til they've got the marks to prove it
 
-
 [Chorus]
 Dm/A                                     Em/B
 Marks to prove it, got the marks to prove it        (Rolling shadow)
@@ -65,12 +62,10 @@ Marks to prove it, got the marks to prove it        (Fallen arrow)
 G
 (Rolling shadows, fallen arrows)
 
-
 [Instrumental]
 G G G F
 G G G F
 G G G F
-
 
 [Chorus]
 Dm/A                                     Em/B
@@ -81,7 +76,6 @@ Dm/A                                     Em/B
 Marks to prove it, got the marks to prove it        (Rolling shadow)
 Dm/A                                     Em/B
 Marks to prove it, got the marks to prove it        (Fallen arrow)
-
 
 [Instrumental]
 G G G F

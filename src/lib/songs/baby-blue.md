@@ -1,6 +1,7 @@
 ---
 title: Baby Blue
 artist: Kevin Oh
+genre: kpop
 tags: [kpop]
 ---
 
@@ -23,14 +24,14 @@ E       A         Am               G#m                Gm   F#m    G#m Am  B
 In good time  the white inside our eyes, will turn to baby blu-u-u-u-ue
 
 [Chorus]
-A         B      G#m       E    
+A         B      G#m       E
 Lalala la la-la, lalala la-la  x2
 A                    Am         G#m              Gm
 With nothing more to say, these words will never change
     F#m      A    B        A
 For you, for you, I will stay
 
-[Interlude] A B G#m E  A B G#m E  A Am G#m Gm  F#m A 
+[Interlude] A B G#m E  A B G#m E  A Am G#m Gm  F#m A
 
 [Verse 3]
 A     B   A    B                  G#m
@@ -43,11 +44,11 @@ All this time, trying to make you mine, falling just like oo-oo-oo-oo-ooh
 [Chorus] [Interlude] [Chorus]
 
 [Chorus]
-A         B      G#m       E    
+A         B      G#m       E
 Lalala la la-la, lalala la-la  x2
 A              Am    G#m                  Gm
 Feeling all at ease, now that you're with me
     F#m        A    B       A
 With you, with you, I will stay
 
-[Outro] A B G#m E  A B Am  
+[Outro] A B G#m E  A B Am

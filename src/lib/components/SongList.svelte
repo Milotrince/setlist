@@ -12,6 +12,14 @@
 </ul>
 
 <style lang="sass">
+  ul
+    line-height: 22px
+    padding-left: 4px
+    list-style-position: inside
+  li
+    white-space: nowrap
+    overflow: hidden
+    text-overflow: ellipsis
   .artist
     text-decoration-color: $primary
 </style>

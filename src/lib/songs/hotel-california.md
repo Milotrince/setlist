@@ -1,6 +1,7 @@
 ---
 title: Hotel California
 artist: Eagles
+genre: rock
 tags: [1970s, rock]
 ---
 
@@ -10,7 +11,7 @@ Capo 2
 
 [Verse 1] (↓↑↓↑-↑↓↑↓--↑-↑↓↑)
 Am                         E7
-  On a dark desert highway, cool wind in my hair 
+  On a dark desert highway, cool wind in my hair
 G                      D
   Warm smell of colitas rising up through the air
 F                          C
@@ -33,7 +34,6 @@ Dm
 E
   I thought I heard them say...
 
-
 [Chorus]
 F                          C
   Welcome to the Hotel California.
@@ -43,7 +43,6 @@ F                               C
 Plenty of room at the Hotel California
     Dm                                       E
 Any time of year, (any time of year) You can find it here
-
 
 [Verse 2]
 Am                            E7
@@ -66,7 +65,6 @@ Dm
 E
   Just to hear them say...
 
-
 [Chorus]
 F                         C
  Welcome to the Hotel California.
@@ -76,7 +74,6 @@ Such a lovely place, (such a lovely place), such a lovely face
 They're livin' it up at the Hotel California
        Dm                                               E
 What a nice surprise, (what a nice surprise) Bring your alibis
-
 
 [Verse]
 Am                        E7
@@ -100,6 +97,5 @@ Dm
   You can check out any time you like
 E7
  But you can never leave...
-
 
 [Instrumental] Am E7 G D F C Dm E   x(until fade)

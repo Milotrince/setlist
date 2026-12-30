@@ -1,9 +1,12 @@
 ---
 title: Wagon Wheel
 artist: Darius Rucker
+genre: country
 tags: [2000s, country]
 ---
+
 Capo 1
+
 [Intro] G D Em C; G D C
 
 [Verse 1]
@@ -36,6 +39,7 @@ I lost my money playing poker so I had to leave town
 But I ain't turning back to living that old life no more
 
 [Chorus]
+
 [Instrumental] G  D  Em  C; G  D  C
 
 [Verse 3]
@@ -49,6 +53,7 @@ I hear my baby calling my name and I know that she's the only one
 And if I died in Raleigh at least I will die free
 
 [Chorus] (Single strum)
+
 [Chorus] (Normal)
 
 [Outro] G  D  Em  C; G  D  C

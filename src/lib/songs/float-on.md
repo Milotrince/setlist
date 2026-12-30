@@ -1,11 +1,13 @@
 ---
 title: Float On
-artist: Modest Mouse 
+artist: Modest Mouse
+genre: indie
 tags: [2000s, alt]
 ---
 
 Capo 6
 
+Chords:
 Fadd9/A  x03213
 
 [Intro]
@@ -21,10 +23,8 @@ I ran my mouth off a bit too much, oh, what can I say
 Em                      Em7
 Well, you just laughed it off, it was all okay
 
-
-[Pre-chorus]
+[Pre-Chorus]
 C Em Fadd9/A Em
-
 
 [Chorus]
 C        Em             Fadd9/A
@@ -35,7 +35,6 @@ C        Em             Fadd9/A
 And we'll all float on, okay
           Em        Em7
 And we'll all float on anyway well
-
 
 [Verse]
   C                           Em                        Fadd9/A
@@ -51,10 +50,8 @@ We both got fired on exactly the same day
 Em
 Well we'll float on good news is on the way
 
-
-[Pre-chorus]
+[Pre-Chorus]
 C Em Fadd9/A Em
-
 
 [Chorus]
 C        Em              Fadd9/A
@@ -74,10 +71,8 @@ Alright, already, we'll all float on
  Fadd9/A                       Em      Em7
 Alright, don't worry, we'll all float on...
 
-
 [Break]
 C
-
 
 [Outro]
 C                       Em              Fadd9/A               Em       Em7

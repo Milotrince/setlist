@@ -1,8 +1,10 @@
 ---
 title: Let It Be
 artist: Beatles
+genre: rock
 tags: [1970s, rock]
 ---
+
 [Intro]
 C  G  Am  F  C  G  F  C
 
@@ -33,8 +35,11 @@ C                 G              F  C/E Dm C
 There will be an answer, let it be
 
 [Chorus]
+
 [Instrumental] F   C/E Dm C   Bb F/A G    F    C      x2
+
 [Solo] C  G  Am  F  C  G  F  C  x2
+
 [Chorus]
 
 [Verse 3]
@@ -50,4 +55,5 @@ I wake up to the sound of music, Mother Mary comes to me
 Speaking words of wisdom, let it be
 
 [Chorus]
+
 [Outro] F   C/E Dm C   Bb F/A G    F    C

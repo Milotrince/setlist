@@ -1,8 +1,10 @@
 ---
 title: Patience
 artist: Guns N' Roses
+genre: rock
 tags: [1980s, country, rock]
 ---
+
 [Intro]
 C G A D    C G A D
 C G C Em   C G D D

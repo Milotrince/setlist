@@ -1,11 +1,12 @@
 ---
 title: My Way
 artist: Frank Sinatra
+genre: jazz
 tags: [1960s, jazz]
 ---
 
 [Intro] D Dmaj7 x2
- 
+
 [Verse 1]
     D               Dmaj7
 And now, the end is near,
@@ -21,8 +22,7 @@ I've lived a life that's full.
 I traveled each and every highway,
     D                    A       Asus4   G    D
 And more, much more than this, I did it m      y way.
- 
- 
+
 [Verse 2]
     D               Dmaj7
 Regrets, I've had a few,
@@ -38,8 +38,7 @@ I planned each charted course,
 Each careful step along the byway,
     D                    A     Asus4    G        D
 And more, much more than this, I did it m      y way.
- 
- 
+
 [Verse 3]
                D                   D7
 Yes there were times, I'm sure you knew,
@@ -53,8 +52,7 @@ I ate it up, and spit it out.
 I faced it all, and I stood tall,
    Asus4    G       D
 And did it m      y way.
- 
- 
+
 [Verse 4]
     D               Dmaj7
 I've loved, I've laughed and cried.
@@ -70,8 +68,7 @@ To think I did all that;
 And may I say - not in a shy way,
     D   A       Asus4        G    D
 "No, oh no not me, I did it m   y way".
- 
- 
+
 [Verse 5]
                D               D7
 For what is a man, what has he got?

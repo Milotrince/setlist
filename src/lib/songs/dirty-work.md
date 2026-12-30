@@ -1,6 +1,7 @@
 ---
 title: Dirty Work
 artist: Steely Dan
+genre: rock
 tags: [1970s, pop]
 ---
 

@@ -1,18 +1,21 @@
 ---
 title: Astronaut / 우주비행사
 artist: Lee Mujin / 이무진
+genre: kpop
 tags: [2020s, kpop]
 ---
-Cm7   8x888x
-F9    x8788x
-BbM7  6x776x
-Gm7   3x333x
-EbM7  x6878x
-D7    x5757x
-Bb7   6x676x
-Bb7/B 7x676x
-AbM7  4x554x
-D7    x3545x
+
+Chords:
+Cm7      8x888x
+F9       x8788x
+BbM7     6x776x
+Gm7      3x333x
+EbM7     x6878x
+D7       x5757x
+Bb7      6x676x
+Bb7/B    7x676x
+AbM7     4x554x
+D7       x3545x
 
 [Verse 1]
 Cm7      F9     BbM7 Gm7

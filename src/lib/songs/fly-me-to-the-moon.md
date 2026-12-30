@@ -1,6 +1,7 @@
 ---
 title: Fly Me to the Moon
 artist: Frank Sinatra
+genre: jazz
 tags: [1990s, jazz]
 ---
 

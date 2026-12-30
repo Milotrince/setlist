@@ -1,8 +1,10 @@
 ---
 title: Tie A Yellow Ribbon
 artist: Tony Orlando & Dawn
+genre: pop
 tags: []
 ---
+
 [Intro] F Am Cm D7 Gm C7
 
 [Verse 1]
@@ -24,7 +26,7 @@ It's been three long years, do you still want me?
 If I don't see a ribbon round the old oak tree,
      F                   F+            Dm               D7
 I'll stay on the bus, forget about us, put the blame on me
-   Gm            Bbm           Gm7       C7      F 
+   Gm            Bbm           Gm7       C7      F
 If I don't see a yellow ribbon round the old Oak tree.
 
 [Verse 2]
@@ -38,6 +40,7 @@ I'm really still in prison, and my love she holds the key.
 a simple yellow ribbon's what I need to set me free; I wrote and told her please
 
 [Chorus]
+
 [Instrumental] F Am Cm D7 Gm C7; F Am Cm D7 Gm
 
 [Bridge]

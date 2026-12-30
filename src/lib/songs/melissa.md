@@ -1,13 +1,15 @@
 ---
 title: Melissa
 artist: Allman Brothers Band
+genre: rock
 tags: [1970s, folk rock]
 ---
-F#m    044200 (F#m7add11/E)
-Emaj7  066400
-Bm     x04430 (Bmadd11/A)
-Amaj7  x06650
 
+Chords:
+F#m      044200 (F#m7add11/E)
+Emaj7    066400
+Bm       x04430 (Bmadd11/A)
+Amaj7    x06650
 
 [Intro] E   F#m   Emaj7   F#m
 
@@ -66,8 +68,6 @@ Cmaj7                          B                       E
  E   F#m   Emaj7   F#m   x4
 
 (fade out)
-
-
 
  [Intro]
 e|-16-14-12--12-------------------------|-----|

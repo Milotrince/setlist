@@ -1,6 +1,7 @@
 ---
 title: Put Your Records On
-artist: Connie Bailey Rae
+artist: Corinne Bailey Rae
+genre: r&b
 tags: [2000s, r&b, pop]
 ---
 
@@ -32,7 +33,7 @@ Cmaj7                            Cmmaj7         G
 
 [Verse 2]
 G                   A7
-Blue as the sky, sunburnt and lonely, 
+Blue as the sky, sunburnt and lonely,
 C                                     G
 Sipping tea in a bar by the roadside,  (just relax, just relax)
                            A7            C                           G

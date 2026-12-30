@@ -1,6 +1,7 @@
 ---
 title: That I Miss You
 artist: Vansire
+genre: indie
 tags: [2010s, dream pop]
 ---
 
@@ -8,8 +9,7 @@ tags: [2010s, dream pop]
 C#m7
 Amaj7   | G#m7   | F#m7   | Emaj7  G#
 Amaj7   | G#m7   | F#m7   | Emaj7  C#m7
- 
- 
+
 [Verse 1]
        Amaj7
 Headed west now
@@ -23,8 +23,7 @@ Staring outside
 Watching every change
 F#m7                            Emaj7      C#m7
     I think it's just a type of way to explain
- 
- 
+
 [Chorus]
       Amaj7
 How I miss you
@@ -42,13 +41,11 @@ Always bummed out
 Cause the world's not right
         Dmaj7
 At this time
- 
- 
+
 [Interlude]
 Amaj7  C#m7  F#m7  Dmaj7
 Amaj7  C#m7  F#m7  G#
- 
- 
+
 [Verse 2]
        Amaj7
 At the drive-thru
@@ -62,8 +59,7 @@ In a streetcar
 Near Corrine Marchand
 F#m7                           Emaj7      C#m7
     I'll go Michel Legrand and set it to song
- 
- 
+
 [Chorus]
       Amaj7
 How I miss you
@@ -77,8 +73,7 @@ Tracing Lichtensteins with my eyes closed
 On the phone at night
        F#m7       Emaj7  G#
 Always bummed out
- 
- 
+
 [Outro]
         Amaj7
 Back in New York

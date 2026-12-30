@@ -1,6 +1,7 @@
 ---
 title: Don't Worry, Be Happy
-artist: Bobby Mcferrin
+artist: Bobby McFerrin
+genre: reggae
 tags: [1980s, reggae]
 ---
 
@@ -50,8 +51,9 @@ G                                              Am
 Don't worry, be happy.   Don't worry, be happy now.
 
 [Chorus]
+
 [Outro] C G Am
 Don't worry, don't worry, don't do it. Be happy. Put a smile on your face.
 Don't bring everybody down.
-Don't worry. It will soon pass, whatever it is. Don't worry, be happy.                                
+Don't worry. It will soon pass, whatever it is. Don't worry, be happy.
    I'm not worried, I'm happy...

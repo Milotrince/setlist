@@ -1,6 +1,7 @@
 ---
 title: Magnet
 artist: NRBQ
+genre: rock
 tags: [1970s, folk rock]
 ---
 
@@ -36,7 +37,6 @@ C
 Why do you treat me this way?
 Dm                  C
 If you could only see
-
 
 [Chorus]
               Gm     Bb

@@ -1,10 +1,11 @@
 ---
 title: A Horse With No Name
 artist: America
+genre: folk
 tags: [1970s, folk rock]
 ---
 
-[Intro]  Em   D6/9   (x2)
+[Intro]  Em   D6/9   x2
 
 [Verse 1]  Em   D6/9
 On the first part of the journey
@@ -38,7 +39,6 @@ I was looking at a river bed
 And the story it told of a river that flowed
         Em                  D6/9
 Made me sad to think it was dead
-
 
 [Chorus]  Em9   Dmaj9
 You see I've been through the desert on a horse with no name

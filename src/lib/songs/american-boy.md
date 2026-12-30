@@ -1,15 +1,15 @@
 ---
 title: American Boy
 artist: Estelle & Kanye West
+genre: r&b
 tags: [2000s, pop, r&b]
 ---
 
 Capo 7
- 
+
 Note: you can also play this as: Amaj7  F  Dm  E7
 Fortnite version at bottom.
- 
- 
+
 [Verse] Amaj7  F  Dm
 Just another one champion sound
 Me and Estelle about to get down
@@ -19,15 +19,13 @@ Bet they give me a pound.
 Tell them put the money in my hand right now.
 Tell the promoter we need more seats,
 We just sold out all the floor seats
- 
- 
+
 [Chorus] Amaj7  F  Dm
 Take me on a trip, I'd like to go some day.
 Take me to New York, I'd love to see LA.
 I really want to come kick it with you.
 You'll be my American Boy.
- 
- 
+
 [Verse] Amaj7  F  Dm
 He said "Hey Sister.
 It's really really nice to meet you."
@@ -39,13 +37,13 @@ I heard that Cali never rains and New York heart awaits.
 First let's see the west end.
 I'll show you to my brethren.
 I'm liking this American Boy. American Boy
- 
+
 [Chorus] Amaj7  F  Dm
 Take me on a trip, I'd like to go some day
 Take me to New York, I'd love to see LA.
 I really want to come kick it with you.
 You'll be my American Boy
- 
+
 [Verse] Amaj7  F  Dm
 Can we get away this weekend?
 Take me to Broadway.
@@ -58,14 +56,14 @@ Sneaker's looking Fresh to death, I'm loving those Shell Toes.
 Walking that walk.
 Talk that slick talk.
 I'm liking this American Boy. American Boy.
- 
+
 [Chorus] Amaj7  F  Dm
 Take me to Chicago, San Francisco Bay
 Take me to New York, I'd love to see LA.
 I really want to come kick it with you.
 You'll be my American Boy
 Let them know a gwan blud
- 
+
 [Verse] Amaj7  F  Dm
 Who Killing em in the UK.
 Everybody gonna to say you K, reluctantly, because most of this press don't f**k with me.
@@ -91,14 +89,13 @@ And I'm feeling like Mike at his Baddest.
 The Pips at they Gladys.
 And I know they love it.
 So to hell with all that rubbish
- 
- 
+
 [Bridge] Amaj7  F  Dm
 Would you be my love, my love.
 Could be mine would you be my love my love, could be mine
 Could you be my love, my love.
 Would you be my American Boy. American Boy
- 
+
 [Chorus] Amaj7  F  Dm
 Take me on a trip, I'd like to go some day
 Take me to Chicago, San Fransisco Bay.

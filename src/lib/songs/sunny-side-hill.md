@@ -1,13 +1,15 @@
 ---
 title: Sunny Side Hill
 artist: ROUND TABLE
+genre: jpop
 tags: [jpop, 2000s]
 ---
 
-Cm7/F x88888
-Fdim7 xx6464
+Chords:
+Cm7/F    x88888
+Fdim7    xx6464
 
-[Intro] Cm7/F  Dm7  C#M7  Cm7  Bmaj7 (2x)
+[Intro] Cm7/F  Dm7  C#M7  Cm7  Bmaj7 x2
 e|-------------------------------------------|
 B|--6~~~~-6~~~~------6~~~~-6~~~~--8----------|
 G|--8b10~-8b10~--7-8-8b10~-8b10~-------------|
@@ -15,32 +17,40 @@ D|----------------------------------8~~-8~~--|
 A|-------------------------------------------|
 E|-------------------------------------------|
 
-
 [Verse 1]
 A#M7               D#M7  D#m7
 Tokubetsu na tegami
+> 特別な手紙
 Dm7       Fdim7    Cm7  Cm7/F
 dokoka ni oite yukou
+> どこかに置いて行こう
 A#M7              D#M7  D#m7
  Tabidachi wa itsudatte
+> 旅立ちはいつだって
 Dm7      Fdim7
 yuuki ga iru kedo
+> 勇気がいるけど
 Cm7 Cm7/F
  Tamerawanai de
+> ためらわないで
 
 [Pre-Chorus]
  Dm7  C#M7      Cm7   Bmaj7
 Doko made datte aruite yuku
+> どこまでだって歩いて行く
     Dm7       C#M7        Cm7          Cm7/F
 Hirogete chizu wa sora ni egakidashite ku
+> 広げて地図は空に描きだしてく
 
 [Chorus]
  A#M7              Cm7
 Fukinukeru kaze wo oikakete hashiru
+> 吹き抜ける風を追いかけて走る
  Dm7               D#m7*
 Dare yori mo saki ni  koko de ma atteru
+> 誰よりも先に ここで待ってる
 
-[Break] Dm7  C#M7  Cm7  Bmaj7 (2x)
+[Break] Dm7  C#M7  Cm7  Bmaj7 x2
 e|---------------------------------------------|
 B|-6~~~~--6--6~~~~-----------6~~~~8-6~~~~-6----|
 G|-8b10~-(10)8b10~-8--7--8-7-8b10~--8b10~-8b10-|
@@ -51,28 +61,38 @@ E|---------------------------------------------|
 [Verse 2]
  A#M7          D#M7  D#m7
 Shinpai shinaide
+> 心配しないで
  Dm7     Fdim7   Cm7   Cm7/F
 namida no ato nara  mou kawaiteru
+> 涙の跡なら もう乾いてる
 
 [Pre-Chorus]
  Dm7    C#M7      Cm7     Bmaj7
 Sukoshi sumashite senobishite
+> 少しすまして背伸びして
    Dm7        C#M7    Cm7            Cm7/F
 Otona no furi hontou wa  shinjite itai
+> 大人のふり 本当は信じていたい
 
 [Chorus]
 A#M7           Cm7
 Fuan na yokogao waraitobashitara
+> 不安な横顔 笑い飛ばしたら
 Dm7                 Cm7   D#m7
 Kokoro no tobira wo akete
+> 心の扉を開けて
 A#M7
 Hamidashita kimochi
+> はみ出した気持ち
 Cm7
 Se-e iippai na no
+> 精一杯なの
 Dm7                  Fm7   A#7
 Uketomeru kimi no tsuyosa
+> 受け止める君の強さ
    D#M7      Dm7     Cm7  Bmaj7    A#M7
 Toomawari da to omou kedo  mitsumete
+> 遠回りだと思うけど 見つめて
 
 [Instrumental] Cm7/F  F#M7
 Dm7  C#M7  Cm7  Bmaj7
@@ -109,17 +129,22 @@ E|------------------------------------------|
 [Chorus]
 A#M7               Cm7
 Fukinukeru kaze wo oikakete hashiru
+> 吹き抜ける風を追いかけて走る
 Dm7                    Cm7   D#m7
 Dare yori mo saki ni koko de
+> 誰よりも先に ここで
 A#M7                Cm7
 Nagaredasu keshiki kono mune ni hibiku
+> 流れだす景色 この胸に響く
 Dm7                 Fm7  A#7
 Kagirinai yume no subete
+> 限りない夢のすべて
      D#M7        Dm7        Cm7  Bmaj7     A#M7
 Itsumade mo tsudzuite ku sutoori kono mama
+> いつまでも続いてくストーリー このまま
 
 [Outro]
-Dm7  C#m7  Cm7  BM7 (2x)
+Dm7  C#m7  Cm7  BM7 x2
 A#M7*
 
 [Outro Solo ? WIP]
@@ -134,5 +159,3 @@ G|--------------------17-16-15--------------------------------------|
 e|----------------------------------------------------------------|
 B|-------13-14b15~-(15)-13----------------------------------------|
 G|-12-15------------------15-14~----------------------------------|
-
-

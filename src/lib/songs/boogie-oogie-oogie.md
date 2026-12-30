@@ -1,11 +1,12 @@
 ---
 title: Boogie Oogie Oogie
 artist: A Taste of Honey
+genre: funk & disco
 tags: [2010s, disco]
 ---
 
 [Verse 1]
-Dm                                    Bb/C            
+Dm                                    Bb/C
 If you're thinkin' you're too cool to boogie
 Dm                             Bb/C
 Boy oh boy have I got news for you
@@ -52,12 +53,11 @@ You can't boogie no more (boogie)
           Bb/C
 Boogie no more
 
-Listen to my bass here... 
+Listen to my bass here...
 
 [Bass Break]
 
 [Outro]
-
 Am  Dm    Gm           C
 Get down, boogie oogie oogie
 Am  Dm    Gm           C

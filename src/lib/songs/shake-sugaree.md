@@ -1,8 +1,10 @@
 ---
 title: Shake Sugaree
 artist: Elizabeth Cotten
+genre: folk
 tags: [1960s, folk, tab]
 ---
+
     A                A               D
 e|---0---0------------0---0-----------2---2---2---2---|
 B|---2---2------------2---2-----------3---3---3---3---|

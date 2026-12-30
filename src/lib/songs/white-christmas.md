@@ -1,8 +1,10 @@
 ---
 title: White Christmas
 artist: Bing Crosby
+genre: christmas
 tags: [christmas]
 ---
+
 [Intro] G Gsus4 G
 
 [Verse 1]

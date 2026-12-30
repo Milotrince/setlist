@@ -1,6 +1,7 @@
 ---
 title: What You Know
 artist: Two Door Cinema Club
+genre: indie
 tags: [2020s, indie, rock]
 ---
 
@@ -12,7 +13,7 @@ F#m
 E6
  To realise it's right before my eyes
 C#m
- And I can take it if it's 
+ And I can take it if it's
 Dmaj7
 What I want to
 
@@ -45,7 +46,7 @@ F#m
 E6                                  C#m
  To think about the questions to address
 C#m
-Am I the one to try to 
+Am I the one to try to
 Dmaj7
 Stop the fire?
 
@@ -57,7 +58,6 @@ E6                                C#m
 I will get there
       Dmaj7
 Just remember I know
-
 
 [Chorus]
 F#m                    F#m7    A

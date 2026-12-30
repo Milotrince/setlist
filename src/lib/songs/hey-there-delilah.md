@@ -1,12 +1,13 @@
 ---
 title: Hey There Delilah
 artist: Plain White T's
+genre: pop
 tags: [2000s, pop]
 ---
 
 [Intro]
 D  F#m  D  F#m
- 
+
 [Verse 1]
 D                            F#m
 Hey there Delilah, what's it like in New York City?
@@ -24,7 +25,7 @@ I'm right there if you get lonely, give this song another listen,
 Close your eyes, listen to my voice it's my disguise,
             A
 I'm by your side.
- 
+
 [Chorus]
 D                      Bm  D                      Bm     A
 Oh it's what you do to me, Oh it's what you do to me,
@@ -32,7 +33,7 @@ D                      Bm  D                      Bm
 Oh it's what you do to me, Oh it's what you do to me,
                D
 What you do to me.
- 
+
 [Verse 2]
 D                         F#m
 Hey there Delilah, I know times are getting hard,
@@ -50,13 +51,13 @@ If every simple song I wrote to you, would take your breath away,
 I'd write it all, even more in love with me you'd fall,
              A
 We'd have it all.
- 
+
 [Chorus]
 D                      Bm  D                      Bm    A
 Oh it's what you do to me, Oh it's what you do to me,
 D                      Bm  D                      Bm    A
 Oh it's what you do to me, Oh it's what you do to me,
- 
+
 [Bridge]
   G                                    A
 A thousand miles seems pretty far, but they've got planes and trains and cars,
@@ -70,7 +71,7 @@ We know that none of them have felt this way,
 Delilah I can promise you, that by the time that we get through,
     Bm                                               A
 The world will never ever be the same, and you're to blame.
- 
+
 [Verse 3]
 D                        F#m
 Hey there Delilah you be good, and don't you miss me,
@@ -82,7 +83,7 @@ G             A            Bm
 We can do whatever we want to,
 G           A               Bm                  A
 Hey there Delilah here's to you, this one's for you.
- 
+
 [Final Chorus]
 D                      Bm  D                      Bm    A
 Oh it's what you do to me, Oh it's what you do to me,

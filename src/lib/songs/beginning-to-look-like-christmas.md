@@ -1,8 +1,10 @@
 ---
 title: Beginning to Look Like Christmas
-artist: M. Buble
+artist: M. Bublé
+genre: christmas
 tags: [christmas]
 ---
+
 [Verse 1]
         D                 G         D         D     F#       G
 It's beginning to look a lot like Christmas, Everywhere you go;
@@ -12,10 +14,10 @@ Take a look in the five-and-ten, glistening once again
 With candy canes and silver lanes aglow.
 
 [Verse 2]
-       D                  G          D       D     F#       G 
+       D                  G          D       D     F#       G
 It's beginning to look a lot like Christmas, Toys in every store,
           Em               A7          D             B
-But the prettiest sight to see is the holly that will be 
+But the prettiest sight to see is the holly that will be
         Em/B A     D
 On your own  front door.
 

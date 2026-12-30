@@ -1,6 +1,7 @@
 ---
 title: We Still Got Us
 artist: Pomplamoose
+genre: indie
 tags: [2010s, indie]
 ---
 
@@ -19,7 +20,7 @@ To the down-and-outs and nay-sayers, well this is what I say
 [Chorus]
             A              Db7             Gbm               Em      A   D
 It's pretty great, that you love me, and I love you, and we say so, everyday so
-     A                   F               E7            
+     A                   F               E7
 Even when the bubble burst, It's not the worst
             A            Db7                Gbm
 It's rather nice just to hold you, when you hold me,

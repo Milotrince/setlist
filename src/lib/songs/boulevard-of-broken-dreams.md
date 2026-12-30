@@ -1,6 +1,7 @@
 ---
 title: Boulevard of Broken Dreams
 artist: Green Day
+genre: rock
 tags: [2000s, emo, rock]
 ---
 
@@ -89,7 +90,6 @@ I walk this empty street, on the boulevard of broken dreams
 Where the city sleeps, and I'm the only one and I walk a...
 
 [Chorus]
-
 C       G            D              Em
     My shadow's the only one that walks beside me
 C        G       D               Em
@@ -98,6 +98,5 @@ C        G       D                 Em
     Sometimes I wish someone out there will find me
 C         G      B
     Till then I walk alone
-
 
 [Outro] Em  C  D   A/C#  G  D#5   x4

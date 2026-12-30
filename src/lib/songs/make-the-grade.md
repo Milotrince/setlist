@@ -1,6 +1,7 @@
 ---
 title: Make the Grade
 artist: Jack Conte
+genre: indie
 tags: [2010s, indie]
 ---
 
@@ -21,7 +22,6 @@ My mind is drawing blanks to fill the page
 But I still won't make the grade,        still won't make the grade
 
 [Chorus]
-
 I'm regaining patience
 
 In the better half of man

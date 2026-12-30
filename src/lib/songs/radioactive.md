@@ -1,15 +1,17 @@
 ---
 title: Radioactive
 artist: Imagine Dragons
+genre: rock
 tags: [2010s, rock, pop]
 ---
 
-G6sus2  3x223x
- 
+Chords:
+G6sus2   3x223x
+
 [Intro]
 Am  C  G6    x3
 G6sus2
- 
+
 [Verse 1]
 Am           C             G
   I'm waking up to ash and dust
@@ -23,7 +25,7 @@ Am             C           G                 D                   Am
 This is it, the apocalypse
   D
 Whoa
- 
+
 [Chorus 1]
            Am            C
 I'm waking up, I feel it in my bones
@@ -37,7 +39,7 @@ Am     C         G            D
   Whoa, whoa, I'm radioactive, radioactive
 Am     C         G            D
   Whoa, whoa, I'm radioactive, radioactive
- 
+
 [Verse 2]
 Am              C             G
    I raise my flags, dye my clothes
@@ -53,7 +55,7 @@ Am              C           G                 D                  Am
 This is it, the apocalypse
   D
 Whoa
- 
+
 [Chorus 2]
            Am            C
 I'm waking up, I feel it in my bones
@@ -67,13 +69,13 @@ Am     C         G            D
   Whoa, whoa, I'm radioactive, radioactive
 Am     C         G            D
   Whoa, whoa, I'm radioactive, radioactive
- 
+
 [Bridge]
 Am         Cmaj7 G           D
 All systems go, sun hasn't died
 Am         Cmaj7  G                D
 Deep in my bones, straight from inside
- 
+
 [Chorus 3]
            Am            C
 I'm waking up, I feel it in my bones

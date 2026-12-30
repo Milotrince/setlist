@@ -1,10 +1,11 @@
 ---
 title: Do You Wanna Do Nothing With Me
 artist: Lawrence
+genre: r&b
 tags: [2010s, rnb]
 ---
 
-[Intro] Bmaj7 Cdim C#m9 Em6/F#  (x2)
+[Intro] Bmaj7 Cdim C#m9 Em6/F#  x2
 
 [Verse]
                        Bmaj7                 Cdim
@@ -15,7 +16,6 @@ Who can take our hand and help us see the world
 But I'm a little unusual, because you see
          C#m9                              Em6/F#
 I seek a different type of thrill for my romantic fantasy
-
 
 [Pre-Chorus]
           Abm7                   B7/A
@@ -47,7 +47,6 @@ We'd be livin' our dreams, as our love grows
         C#m9                        Em6/F#
 What an intimate occasion -- you and me and HBO
 
-
 [Pre-Chorus]
              Abm7                    B7/A
 'til morning light, so wrong yet so right
@@ -70,7 +69,7 @@ Do you wanna do nothing with me?
                               C#m9  Em6/F#
 Do you wanna do nothing with me?      Oh oh oh
 
-[Solo] Bmaj7 Cdim C#m9 Em6/F#  (x2)
+[Solo] Bmaj7 Cdim C#m9 Em6/F#  x2
 
 [Pre-Chorus]
 Abm7

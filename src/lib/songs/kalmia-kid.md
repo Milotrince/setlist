@@ -1,8 +1,10 @@
 ---
 title: Kalmia Kid
 artist: Chloe Moriondo
+genre: indie
 tags: [2010s, indie]
 ---
+
 [Intro] G Gmaj7 E7 A D D7
 
 [Verse 1]
@@ -48,8 +50,6 @@ I never really know which way I'm goin'
 But I guess the weather's warm enough to bear
                     D              D7
 And I never have to brush or do my hair
-
-
 
 [Pre-Chorus]
       C

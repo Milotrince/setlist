@@ -1,15 +1,16 @@
 ---
 title: No Children
 artist: The Mountain Goats
+genre: folk
 tags: [2000s, folk, rock]
 ---
 
-Capo on 1st fret
- 
+Capo 1
+
 [Intro]
 Em  A  Em  A
 F  G  C
- 
+
 [Verse]
 C                     G
 I hope that our few remaining friends
@@ -19,7 +20,7 @@ Give up on trying to save us
 I hope we come up with a fail-safe plot
         F                        C
 To piss off the dumb few that forgave us
- 
+
 C                    G
 I hope the fences we mended
 F                           G
@@ -28,7 +29,7 @@ Fall down beneath their own weight
 And I hope we hang on past the last exit
   F                     G
 I hope it's already too late
- 
+
     C
 And I hope the junkyard a few blocks from here
 Am
@@ -37,7 +38,7 @@ Am
 And I hope the rising black smoke carries me far away
                  G                  F
 And I never come back to this town again
- 
+
 [Chorus]
       G              C
 In my life, I hope I lie
@@ -47,11 +48,11 @@ And tell everyone you were a good wife
 And I hope you die
                G      C
 I hope we both die
- 
+
 [Instrumental]
 Em  A  Em  A
 F  G  C
- 
+
 [Verse]
 C                   G
 I hope I cut myself shaving tomorrow
@@ -61,7 +62,7 @@ I hope it bleeds all day long
 Our friends say it's darkest before the sun rises
 F                             C
 We're pretty sure they're all wrong
- 
+
 C                       G
 I hope it stays dark forever
 F                      G
@@ -70,7 +71,7 @@ I hope the worst isn't over
 And I hope you blink before I do
     F                  G
 And I hope I never get sober
- 
+
       C
 And I hope when you think of me years down the line,
     Am
@@ -79,7 +80,7 @@ You can't find one good thing to say
 And I'd hope that if I found the strength to walk out
                               G
 You'd stay the hell out of my way
- 
+
 [Chorus]
      F                             G
 I am drowning, there is no sign of land
@@ -91,10 +92,9 @@ Hand in unlovable hand
 And I hope you die
               G       C
 I hope we both die
- 
+
 [Outro]
 Em  A  Em  A
 F  G  C
 Em  A  Em  A
 F  G  C    C/D C/E
- 

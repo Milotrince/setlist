@@ -1,6 +1,7 @@
 ---
 title: Social Cues
 artist: Cage the Elephant
+genre: rock
 tags: [2000s, rock]
 ---
 
@@ -20,7 +21,7 @@ Em                    D
 A                     Bm
   Sleight of the hand,  modern gold
 
-[Pre-chorus]
+[Pre-Chorus]
 Em             D         Em
   Starry-eyed child left behind
 D            A        Em
@@ -42,7 +43,7 @@ I-I-I don't know if it is right to live this way, yeah
 G5             Em         A                 F#m
 I'll be in the back room, tell me when it's over
 Bm
-People always say, "Man, at least you're on the radio”
+People always say, "Man, at least you're on the radio"
 
 [Interlude]
 Em       D
@@ -62,8 +63,7 @@ Em                     D
 A                  Bm
 The best die young,  immortalized
 
-
-[Pre-chorus]
+[Pre-Chorus]
 Em             D              Em
    Starry-eyed children left behind
     D            A       Em
@@ -85,7 +85,7 @@ I-I-I don't know if it is right to live this way, yeah
 G5             Em         A                 F#m
 I'll be in the back room, tell me when it's over
 Bm                          A
-People always say, "Man, at least you're on the radio”
+People always say, "Man, at least you're on the radio"
 
 [Interlude]
 Em       D
@@ -115,6 +115,6 @@ I-I-I don't know if it is right to live this way, yeah
 G5             Em         A                 F#m
 I'll be in the back room, tell me when it's over
 Bm                          A                   F#m
-People always say, "Man, at least you're on the radio”
+People always say, "Man, at least you're on the radio"
 N.C.
-“At least you're on the radio-ho”
+"At least you're on the radio-ho"

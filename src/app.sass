@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Nanum+Gothic+Coding:wght@400700&display=swap')
+@import url('https://fonts.googleapis.com/css2?family=Nanum+Gothic+Coding:wght@400;700&display=swap')
 
 $primary: #ff436c
 $secondary: #0abeeb
@@ -7,6 +7,7 @@ $highlight: #fffb00
 html
   font-family: "Nanum Gothic Coding", monospace
   font-style: normal
+  text-decoration-skip-ink: none
 
 body.light-mode
   --text: #000
@@ -49,3 +50,27 @@ body
     border-radius: 2px
     &:focus-within
       outline: 5px auto $secondary
+
+// Browsers give pre its own monospace font.
+pre
+  font-family: inherit
+  line-height: 1.2
+
+// Fit a two-digit fret into one monospace column.
+.fret
+  display: inline-block
+  width: 1ch
+  white-space: nowrap
+  > span
+    display: inline-block
+    color: $primary
+    transform: translateX(0.08ch) scaleX(0.42)
+    transform-origin: left
+
+.lyrics-only .music,
+.lyrics-only .pad,
+.script-romanized .original,
+.script-original .romanized,
+.script-both .solo,
+.script-both .pad
+  display: none

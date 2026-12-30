@@ -1,8 +1,10 @@
 ---
 title: Holly Jolly Christmas
 artist: Johnny Marks
+genre: christmas
 tags: [christmas]
 ---
+
 [Verse 1]
        C                                                 G7
 Have a holly, jolly Christmas, it's the best time of the year,

@@ -1,10 +1,11 @@
 ---
 title: My Stoves On Fire
 artist: Robert Lester Folsom
+genre: rock
 tags: [1970s, folk rock]
 ---
 
-[Intro] D Bm D Bm  (x2)
+[Intro] D Bm D Bm  x2
 
 [Verse 1]
 D                             Bm

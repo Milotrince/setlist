@@ -1,6 +1,7 @@
 ---
 title: Steady As She Goes
 artist: The Raconteurs
+genre: rock
 tags: [2000s, rock]
 ---
 
@@ -36,7 +37,7 @@ You've had too much to think, now you need a wife
 
 Steady as she goes
 So steady as she goes
- 
+
      G                A                B
 G|--------------------2-2-2-2-2-2-2-2--4-4-4-4-4-4-4-4--|
 D|---5-5-5-5-5-5-5-5--2-2-2-2-2-2-2-2--4-4-4-4-4-4-4-4--|
@@ -82,7 +83,6 @@ You'll always feel as though you tripped and fell
                      Bm   F#   A   E
 So steady as she goes
 Steady as she goes
-
 
 [Verse]
                   Bm          F#       A       E

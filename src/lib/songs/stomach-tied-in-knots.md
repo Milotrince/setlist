@@ -1,8 +1,10 @@
 ---
 title: Stomach Tied In Knots
 artist: Sleeping with Sirens
+genre: rock
 tags: [2010s, punk]
 ---
+
 Capo 2
 
 [Verse 1]
@@ -19,7 +21,7 @@ And I'll push you away      mm I get so afraid, oh no
 
 [Chorus]
                       Em        G      C
-And I can't live without you now, oh-oh 
+And I can't live without you now, oh-oh
                    Em         G        C
 I can't even live with myself, Oh-oh-oh
                       Em        G      C
@@ -47,15 +49,9 @@ I do this every single time
                      G       C            Em      C
 And I'll push you away      oh I get so afraid, oh no
 
-
-
-
-
-
-
 [Chorus]
                       Em        G      C
-And I can't live without you now, oh-oh 
+And I can't live without you now, oh-oh
                    Em         G        C
 I can't even live with myself, Oh-oh-oh
                       Em        G      C
@@ -78,7 +74,7 @@ I can't live without you
 
 [Chorus]
                       Em        G      C
-And I can't live without you now, oh-oh 
+And I can't live without you now, oh-oh
                    Em         G        C
 I can't even live with myself, Oh-oh-oh
                       Em        G      C

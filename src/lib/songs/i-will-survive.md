@@ -1,12 +1,13 @@
 ---
 title: I Will Survive
 artist: Gloria Gaynor
+genre: funk & disco
 tags: [1970s, disco, pop]
 ---
 
 [Verse]
    Am7                       Dm7
-At first I was afraid, I was petrified 
+At first I was afraid, I was petrified
               G7                             Cmaj7
 Kept thinking I could never live without you by my side
            Fmaj7                         Bm7-5
@@ -22,13 +23,13 @@ If I had known for just one second you'd be back to bother me
 
 [Chorus]
           Am7             Dm7
-Go on now go, walk out the door, 
+Go on now go, walk out the door,
           G         G7                 Cmaj7
 just turn around now 'cause you're not welcome anymore
 Fmaj7                            Bm7-5
 weren't you the one who tried to hurt me with goodbye
               Esus4                      E
-did you think I'd crumble? Did you think I'd lay down and die 
+did you think I'd crumble? Did you think I'd lay down and die
            Am7          Dm7     G              G7             Cmaj7
 Oh no not I, I will survive, as long as I know how to love I know I'll stay alive
          Fmaj7                         Bm7-5
@@ -37,6 +38,7 @@ I've got all my life to live, I've got all my love to give
 and I'll survive, I will survive, hey hey
 
 [Instrumental] Am7   Dm7    G    G7    Cmaj7    Fmaj7    Bm7-5    Esus4  E   x2
+
 [Verse]
         Am7                           Dm7
 It took all the strength I had not to fall apart

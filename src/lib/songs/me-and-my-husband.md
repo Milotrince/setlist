@@ -1,6 +1,7 @@
 ---
 title: Me and My Husband
 artist: Mitski
+genre: indie
 tags: [2010s, indie, rock]
 ---
 
@@ -18,7 +19,6 @@ And all of my memories
 And all of the things I have seen will be gone
         Ab           F         Bb
 With my eyes with my body with me
-
 
 [Chorus]
     Gb
@@ -50,7 +50,6 @@ And I am the idiot with the painted face
 In the corner, taking up space
     Gb            Ab       A           Bb
 But when he walks in, I am loved, I am loved
-
 
 [Chorus]
 Gb

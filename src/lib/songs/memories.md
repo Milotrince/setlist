@@ -1,9 +1,12 @@
 ---
 title: Memories
 artist: Maroon 5
+genre: pop
 tags: [2010s, pop]
 ---
+
 Capo 4
+
 [Chorus]
 G                  D            Em                 Bm
 Here's to the ones that we got, Cheers to the wish you were here but you're not
@@ -33,6 +36,7 @@ C          G                      C                    D
   But everything gon' be alright, go and raise a glass and say, ayy
 
 [Chorus]
+
 [Refrain] D Em Bm C G (Doo doo..)
 C              D                    N.C.
 Memories bring back memories, bring back you

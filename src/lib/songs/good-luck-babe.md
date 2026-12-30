@@ -1,6 +1,7 @@
 ---
 title: Good Luck, Babe
 artist: Chappell Roan
+genre: pop
 tags: [2020s, pop]
 ---
 
@@ -120,6 +121,5 @@ You'd have to stop the world just to stop the feeling
 You'd have to stop the world just to stop the feeling
         D                             Bm          G
 You'd have to stop the world just to stop the feeling
-
 
 (End of song slows down gradually so that by the end the pitch of the last chord is really F#.)

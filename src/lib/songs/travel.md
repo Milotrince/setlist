@@ -1,6 +1,7 @@
 ---
 title: Travel / 여행
 artist: BOL4 / 볼빨간사춘기
+genre: kpop
 tags: [2010s, kpop]
 ---
 

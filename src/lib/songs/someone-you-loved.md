@@ -1,12 +1,12 @@
 ---
 title: Someone You Loved
 artist: Lewis Capaldi
+genre: pop
 tags: [1970s, folk]
 ---
 
 [Intro]
 C   G   Am  F
-
 
 [Verse 1]
 C                          G                              Am     F
@@ -20,7 +20,6 @@ It's easy to say, but it's never the same
                 Am                                F
 I guess I kinda liked the way you numbed all the pain
 
-
 [Chorus]
                 C             G
 Now the day bleeds into nightfall
@@ -30,7 +29,6 @@ And you're not here to get me through it all
 I let my guard down, and then you pulled the rug
                     Am                         F
 I was getting kinda used to being someone you loved
-
 
 [Verse 2]
 C                            G                               Am     F
@@ -44,7 +42,6 @@ It's easy to say, but it's never the same
                 Am                             F
 I guess I kinda liked the way you helped me escape
 
-
 [Chorus]
                C                G
 Now the day bleeds into nightfall
@@ -55,7 +52,6 @@ I let my guard down, and then you pulled the rug
                     Am                         F
 I was getting kinda used to being someone you loved
 
-
 [Bridge]
     Dm           Am                  G
 And I tend to close my eyes when it hurts sometimes
@@ -63,7 +59,6 @@ And I tend to close my eyes when it hurts sometimes
 I fall into your arms
          Am7                         G
 I'll be safe in your sound 'til I come back around
-
 
 [Chorus]
 N.C.                 C*               G*
@@ -83,7 +78,6 @@ And you're not here to get me through it all
 I let my guard down, and then you pulled the rug
                     Am                         F
 I was getting kinda used to being someone you loved
-
 
 [Outro]
                   C*                           G*

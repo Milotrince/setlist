@@ -1,17 +1,14 @@
 ---
 title: Vienna
 artist: Billy Joel
+genre: rock
 tags: [1970s, ballad]
 ---
 
-
 [Intro]
-
 | Caug     | E7   F   | Fm/Ab  G7   | C        |
 
-
 [Verse 1]
-
 Am               C
    Slow down you crazy child
        G                 Bb
@@ -30,9 +27,7 @@ You got so much to do and only
 C                   Bm    E9sus4  E
 So many hours in a day
 
-
 [Chorus]
-
 F                             G
    But you know that when the truth is told
              C             Em/B
@@ -46,9 +41,7 @@ When will you realize
 G                  C
   Vienna waits for you
 
-
 [Verse 2]
-
 Am                  C
    Slow down you're doing fine
              G
@@ -69,9 +62,7 @@ Though you can see when you're wrong
              C                             Bm            E9sus4 E
 You know you can't always see when you're right, you're ri  -   ight
 
-
 [Chorus]
-
 F                            G
    You got your passion, you got your pride
     C                   Em/B       Am        C/G
@@ -83,15 +74,11 @@ When will you realize
 G             C
   Vienna waits for you
 
-
 [Instrumental]
-
 | Am   C   | G    Bb       |
 | F    C   | Bm   E9sus4 E |
 
-
 [Chorus]
-
 F                 G
    Slow down you crazy child
              C             Em/B
@@ -118,15 +105,11 @@ Why don't you realize
 G            C
   Vienna waits for you
 
-
 [Tag]
-
 A7               Ab7 N.C.
    When will you realize
 G          Caug
   Vienna waits for you
 
-
 [Outro]
-
 |(Caug)    | E7   F   | Fm/Ab  G7   | C     C

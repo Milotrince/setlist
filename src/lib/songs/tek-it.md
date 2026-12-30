@@ -1,25 +1,26 @@
 ---
 title: Tek It
 artist: Cafuné
+genre: indie
 tags: [2020s, indie]
 ---
 
-[Voicings]
-Am7     5x55(5)0
-Gmaj7   3x443x
-Em7     020000
-Cmaj7   x32000
-Cmaj7*  x35453
-D6      x54000
-Bm11    x2x233
-Bm11*   x2x232
-Gmaj7/A x00002
- 
+Chords:
+Am7      5x55(5)0
+Gmaj7    3x443x
+Em7      020000
+Cmaj7    x32000
+Cmaj7*   x35453
+D6       x54000
+Bm11     x2x233
+Bm11*    x2x232
+Gmaj7/A  x00002
+
 [Verse 1]
 Am7                         Am7             Gmaj7   Em7
 Where did you learn what it means to reciprocate?
     Am7                 Am7           Gmaj7   Em7
-And how much can I be expected to tolerate?
+And how much can I be expected to tolerate?
      Am7                        D7
 So I started to think about the plans I made
     Gmaj7  Em7
@@ -28,12 +29,12 @@ The debt unpaid
 And you just can't call
 D7          Gmaj7
   a spade a spade
- 
+
 [Chorus]
 Cmaj7  D6         Em7
 I     watch the moon
               Cmaj7
-Let it run  my mood
+Let it run  my mood
 D6                  Em7
 Can't stop thinking of you
 Cmaj7  D6    Em7
@@ -42,7 +43,7 @@ Cmaj7           D6
 So long nice to know you I'll be
 Bm7    Cmaj7*
 Moving on
- 
+
 [Verse 2]
 Am7
 We started off in such a nice place
@@ -60,12 +61,12 @@ You'd be holding, having trouble
 O-o-owning and admit that
      Bm11*
 I am hoping
- 
+
 [Chorus]
 Cmaj7  D6         Em7
 I      watch the moon
               Cmaj7
-Let it run  my mood
+Let it run  my mood
 D6                  Em7
 Can't stop thinking of you
 Cmaj7  D6    Em7
@@ -76,10 +77,10 @@ Bm7    Cmaj7*
 Moving on
 Bm7    Cmaj7*
 Moving on
- 
+
 [Interlude]
 Bm7 Cmaj7*  x8
- 
+
 [Bridge]
 Am7
 You

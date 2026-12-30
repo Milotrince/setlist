@@ -1,9 +1,12 @@
 ---
 title: Holes
 artist: Passenger
+genre: folk
 tags: [2010s, indie, folk]
 ---
+
 Capo 9
+
 [Intro] Em7  D/F#  G  x4
 
 [Verse] Em7  D/F#  G
